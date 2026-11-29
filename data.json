@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T15:55:50.921Z",
+  "generatedAt": "2026-11-29T15:58:20.412Z",
   "owner": "sortilege-inc",
   "counts": {
     "tracked": 133,
-    "org": 144,
-    "untracked": 11,
+    "org": 147,
+    "untracked": 14,
     "accessLimited": 0,
     "openTasks": 244,
     "backlogRepos": 2,
@@ -143,7 +143,7 @@
     "titterpig-mastra": {
       "slug": "titterpig-mastra",
       "description": null,
-      "pushedAt": "2026-11-28T13:31:59Z",
+      "pushedAt": "2026-11-28T16:53:05Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -317,7 +317,7 @@
     "titterpig-doublecheck": {
       "slug": "titterpig-doublecheck",
       "description": null,
-      "pushedAt": "2026-11-28T08:25:49Z",
+      "pushedAt": "2026-11-29T14:39:37Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -978,7 +978,7 @@
     "titterpig-dsl-l5r5e": {
       "slug": "titterpig-dsl-l5r5e",
       "description": "Legend of the Five Rings 5th Edition - Titterpig DSL Implementation",
-      "pushedAt": "2026-11-28T13:31:47Z",
+      "pushedAt": "2026-11-28T16:52:45Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2354,7 +2354,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-11-27T17:10:24Z",
+      "pushedAt": "2026-11-28T15:56:37Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -2369,7 +2369,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-11-28T15:55:46Z",
+        "created_at": "2026-11-29T15:58:11Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -5489,9 +5489,36 @@
   },
   "untracked": [
     {
+      "slug": "daemmerung",
+      "description": null,
+      "pushedAt": "2026-11-29T01:17:10Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "thousand-year-vampire",
+      "description": "Ruslana: a game of Thousand Year Old Vampire (instance of sortilege-vtt-thousandyearvampire)",
+      "pushedAt": "2026-11-28T23:45:37Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "sortilege-vtt-thousandyearvampire",
+      "description": "Thousand Year Old Vampire: a solo play surface over the Titterpig DSL corpus",
+      "pushedAt": "2026-11-28T20:07:08Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
       "slug": "titterpig-dsl-thousandyearvampire",
       "description": "Thousand Year Vampire",
-      "pushedAt": "2026-11-28T08:29:45Z",
+      "pushedAt": "2026-11-28T20:06:53Z",
       "archived": false,
       "visibility": "private",
       "freshness": "fresh",
