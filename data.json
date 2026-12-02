@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:54:20.326Z",
+  "generatedAt": "2026-12-02T03:53:30.094Z",
   "owner": "sortilege-inc",
   "counts": {
     "tracked": 133,
@@ -181,7 +181,7 @@
     "titterpig-synthesist": {
       "slug": "titterpig-synthesist",
       "description": "Titterpig Synthesist",
-      "pushedAt": "2026-11-30T13:36:41Z",
+      "pushedAt": "2026-12-01T03:17:56Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -215,7 +215,7 @@
     "titterpig-dsl": {
       "slug": "titterpig-dsl",
       "description": "A Domain Specific Language for encoding Tabletop Roleplaying Game Sourcebooks",
-      "pushedAt": "2026-11-27T06:44:09Z",
+      "pushedAt": "2026-12-01T21:28:52Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -978,7 +978,7 @@
     "titterpig-dsl-l5r5e": {
       "slug": "titterpig-dsl-l5r5e",
       "description": "Legend of the Five Rings 5th Edition - Titterpig DSL Implementation",
-      "pushedAt": "2026-11-30T02:36:15Z",
+      "pushedAt": "2026-12-01T16:25:37Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2053,7 +2053,7 @@
     "sortilege-vtt-l5r5e": {
       "slug": "sortilege-vtt-l5r5e",
       "description": "Legend of the Five Rings 5e VTT",
-      "pushedAt": "2026-11-18T15:15:46Z",
+      "pushedAt": "2026-12-01T16:26:05Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2354,7 +2354,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-11-29T15:59:27Z",
+      "pushedAt": "2026-11-30T19:55:21Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -2369,7 +2369,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-11-30T19:54:12Z",
+        "created_at": "2026-12-02T03:53:23Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -2755,7 +2755,7 @@
     "dossiers": {
       "slug": "dossiers",
       "description": "Deep dives on constructed player characters",
-      "pushedAt": "2026-11-25T14:40:17Z",
+      "pushedAt": "2026-12-01T03:17:52Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -4588,7 +4588,7 @@
     "portents-and-fortunes": {
       "slug": "portents-and-fortunes",
       "description": "Portents & Fortunes",
-      "pushedAt": "2026-11-18T21:49:12Z",
+      "pushedAt": "2026-12-01T16:26:41Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -4674,7 +4674,7 @@
     "the-bushi-oni": {
       "slug": "the-bushi-oni",
       "description": "The Bushi Oni",
-      "pushedAt": "2026-11-18T15:21:38Z",
+      "pushedAt": "2026-12-01T16:26:47Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -5052,7 +5052,7 @@
     "fragilepeace": {
       "slug": "fragilepeace",
       "description": "The Fragile Peace",
-      "pushedAt": "2026-11-24T23:15:53Z",
+      "pushedAt": "2026-12-01T16:26:53Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -5163,7 +5163,7 @@
     "war-of-the-dragon-banners": {
       "slug": "war-of-the-dragon-banners",
       "description": "War of the Dragon Banners",
-      "pushedAt": "2026-11-18T17:51:27Z",
+      "pushedAt": "2026-11-30T20:31:40Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -5489,6 +5489,24 @@
   },
   "untracked": [
     {
+      "slug": "sortilege-vtt-thingswebecome",
+      "description": null,
+      "pushedAt": "2026-12-01T01:05:18Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "titterpig-dsl-things-we-become",
+      "description": "The Things We Become",
+      "pushedAt": "2026-12-01T01:05:01Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
+    },
+    {
       "slug": "titterpig-dsl-yazebasbedbreakfast",
       "description": "Yazeba's Bed & Breakfast in Titterpig DSL (spec 0.6)",
       "pushedAt": "2026-11-30T13:03:24Z",
@@ -5561,15 +5579,6 @@
       "isDslCorpus": false
     },
     {
-      "slug": "sortilege-vtt-thingswebecome",
-      "description": null,
-      "pushedAt": "2026-11-22T19:39:53Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
       "slug": "sortilege-vtt-cyborg",
       "description": "CY_BORG virtual tabletop (Speed Run)",
       "pushedAt": "2026-11-22T19:31:18Z",
@@ -5604,15 +5613,6 @@
       "visibility": "private",
       "freshness": "fresh",
       "isDslCorpus": false
-    },
-    {
-      "slug": "titterpig-dsl-things-we-become",
-      "description": "The Things We Become",
-      "pushedAt": "2026-11-17T18:54:32Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
     },
     {
       "slug": "titterpig-dsl-cy_borg-3rdparty",
