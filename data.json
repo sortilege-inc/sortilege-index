@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:27:35.363Z",
+  "generatedAt": "2026-12-08T19:15:43.839Z",
   "owner": "sortilege-inc",
   "counts": {
     "tracked": 133,
@@ -500,7 +500,7 @@
       "description": "Ars Magica Definitive Edition - Titterpig DSL Implementation",
       "pushedAt": "2026-11-27T22:30:40Z",
       "archived": false,
-      "visibility": "private",
+      "visibility": "public",
       "defaultBranch": "main",
       "language": "Python",
       "license": null,
@@ -510,7 +510,13 @@
       "freshness": "fresh",
       "isDslCorpus": true,
       "openItems": 0,
-      "lastRun": null,
+      "lastRun": {
+        "conclusion": "success",
+        "created_at": "2026-11-30T03:35:18Z",
+        "head_branch": "main",
+        "name": "CodeQL Security Risk Assessment",
+        "status": "completed"
+      },
       "standards": {
         "readme": false,
         "license": true,
@@ -2345,7 +2351,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-12-06T16:06:46Z",
+      "pushedAt": "2026-12-07T20:28:34Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -2360,7 +2366,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-12-07T20:27:28Z",
+        "created_at": "2026-12-08T19:15:34Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -3283,7 +3289,7 @@
     "oaths-new-horizons-sortilege": {
       "slug": "oaths-new-horizons-sortilege",
       "description": "Oath: New Horizons",
-      "pushedAt": "2026-12-07T19:37:00Z",
+      "pushedAt": "2026-12-08T03:28:42Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
