@@ -232,7 +232,9 @@
             { "name": "The Bushi Oni", "desc": "A multi-player L5R 5e murder-conspiracy campaign (L5R5e VTT instance).", "repo": "the-bushi-oni", "status": "In Progress" },
             { "name": "Kill Fee", "desc": "A Daggerheart mini-campaign in Night City.", "repo": "kill-fee", "status": "In Progress" },
             { "name": "Fall of London", "desc": "Renegade's published VtM5e chronicle, 2023–24 (VtM5e VTT instance).", "repo": "fall-of-london-2023" },
-            { "name": "Banes of Beleriand", "desc": "A The One Ring 2e campaign (TOR2e VTT instance).", "repo": "banes-of-beleriand", "status": "In Progress" }
+            { "name": "Banes of Beleriand", "desc": "A The One Ring 2e campaign (TOR2e VTT instance).", "repo": "banes-of-beleriand", "status": "In Progress" },
+            { "name": "Ptolus — Velvet Glove, Iron Fist", "desc": "A 2026 D&D 5e campaign in the City of Ptolus, archived (D&D 5e VTT instance).", "repo": "ptolus-velvet-glove-iron-fist" },
+            { "name": "The Fallow Season (Theros)", "desc": "A 2025 D&D 5e campaign on Theros (D&D 5e VTT instance).", "repo": "the-fallow-season" }
           ]
         },
         {
@@ -241,7 +243,8 @@
           "projects": [
             { "name": "Collateral", "desc": "", "repo": "collateral" },
             { "name": "Only Lovers Left Alive", "desc": "A two-character VtM5e play page.", "repo": "only-lovers-left-alive" },
-            { "name": "The Fallow Season", "desc": "An Aegean campaign.", "repo": "the-fallow-season-aegean" }
+            { "name": "The Fallow Season", "desc": "An Aegean campaign.", "repo": "the-fallow-season-aegean" },
+            { "name": "Blood Cotillion", "desc": "The TEETH one-shot under the 2024 rules (D&D 5e VTT instance).", "repo": "blood-cotillion" }
           ]
         }
       ]
