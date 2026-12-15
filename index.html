@@ -19,6 +19,7 @@
       --coral:     #cc4f48;
       --teal:      #4d7d6d;
       --forest:    #375442;
+      --gold:      #8a6a1c;
 
       --bg-1:   #f7f2e7;   /* warm cream light */
       --bg-2:   #ece3d1;   /* cream shadow     */
@@ -30,7 +31,7 @@
     }
     :root[data-theme="dark"] {
       --slate:#7ea0b6; --navy:#6b86a2; --plum:#9784ab; --violet:#a08fce;
-      --terracotta:#d3764a; --orange:#e6a256; --coral:#e06b62; --teal:#6fa693; --forest:#6a9678;
+      --terracotta:#d3764a; --orange:#e6a256; --coral:#e06b62; --teal:#6fa693; --forest:#6a9678; --gold:#d4b05a;
       --bg-1:#211d17; --bg-2:#161310; --panel:#2a251d; --panel-2:#231f18;
       --line:#4a4130; --ink:#efe7d3; --ink-soft:#b7aa8c;
     }
@@ -422,6 +423,7 @@
     // Status label -> badge color. Add your own; "Unknown" is the default.
     const STATUS = {
       "Unknown":       "var(--ink-soft)",
+      "0.6-compliant": "var(--gold)",
       "0.5-compliant": "var(--navy)",
       "0.4-compliant": "var(--terracotta)",
       "Live":        "var(--teal)",
