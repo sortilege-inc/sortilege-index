@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T03:06:13.391Z",
+  "generatedAt": "2026-12-15T03:28:18.535Z",
   "owner": "sortilege-inc",
   "counts": {
-    "tracked": 133,
-    "org": 175,
-    "untracked": 42,
+    "tracked": 136,
+    "org": 176,
+    "untracked": 40,
     "accessLimited": 0,
-    "openTasks": 243,
+    "openTasks": 249,
     "backlogRepos": 2,
     "errors": 0
   },
@@ -181,7 +181,7 @@
     "titterpig-synthesist": {
       "slug": "titterpig-synthesist",
       "description": "Titterpig Synthesist",
-      "pushedAt": "2026-12-14T19:16:29Z",
+      "pushedAt": "2026-12-15T03:23:08Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2351,7 +2351,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-12-13T22:31:52Z",
+      "pushedAt": "2026-12-15T03:28:08Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -2366,7 +2366,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-12-15T03:06:07Z",
+        "created_at": "2026-12-15T03:28:11Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -4824,6 +4824,92 @@
         }
       ]
     },
+    "ptolus-velvet-glove-iron-fist": {
+      "slug": "ptolus-velvet-glove-iron-fist",
+      "description": null,
+      "pushedAt": "2026-12-15T03:25:00Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "the-fallow-season": {
+      "slug": "the-fallow-season",
+      "description": "The Fallow Season (Theros, D&D 5e) — an instance of sortilege-vtt-dnd5e",
+      "pushedAt": "2026-12-14T23:53:35Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "collateral": {
       "slug": "collateral",
       "description": "Collateral",
@@ -4942,6 +5028,49 @@
           ],
           "source": "standards"
         },
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "blood-cotillion": {
+      "slug": "blood-cotillion",
+      "description": "Blood Cotillion under the 2024 rules — an instance of sortilege-vtt-dnd5e",
+      "pushedAt": "2026-12-14T23:53:49Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
         {
           "text": "Add a LICENSE",
           "done": false,
@@ -5479,27 +5608,27 @@
   },
   "untracked": [
     {
-      "slug": "ptolus-velvet-glove-iron-fist",
-      "description": null,
-      "pushedAt": "2026-12-14T23:54:01Z",
+      "slug": "titterpig-index",
+      "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
+      "pushedAt": "2026-12-15T03:26:47Z",
       "archived": false,
       "visibility": "private",
       "freshness": "fresh",
       "isDslCorpus": false
+    },
+    {
+      "slug": "titterpig-dsl-fifthseason",
+      "description": "Titterpig DSL corpus: The Fifth Season (Green Ronin, AGE) at spec 0.6",
+      "pushedAt": "2026-12-15T03:22:17Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
     },
     {
       "slug": "perihelion",
       "description": "Perihelion — an Eclipse Phase 2e campaign (Sortilege)",
       "pushedAt": "2026-12-14T23:53:53Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "blood-cotillion",
-      "description": "Blood Cotillion under the 2024 rules — an instance of sortilege-vtt-dnd5e",
-      "pushedAt": "2026-12-14T23:53:49Z",
       "archived": false,
       "visibility": "private",
       "freshness": "fresh",
@@ -5518,15 +5647,6 @@
       "slug": "at-the-wolds-end",
       "description": "At the Wold's End: a Stonetop campaign, an instance of sortilege-vtt-stonetop",
       "pushedAt": "2026-12-14T23:53:39Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "the-fallow-season",
-      "description": "The Fallow Season (Theros, D&D 5e) — an instance of sortilege-vtt-dnd5e",
-      "pushedAt": "2026-12-14T23:53:35Z",
       "archived": false,
       "visibility": "private",
       "freshness": "fresh",
@@ -5644,15 +5764,6 @@
       "slug": "sortilege-vtt-arkhamhorror",
       "description": "Sortilege VTT for Arkham Horror RPG, generated from titterpig-dsl-arkhamhorror",
       "pushedAt": "2026-12-14T23:48:59Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "titterpig-index",
-      "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
-      "pushedAt": "2026-12-14T19:19:38Z",
       "archived": false,
       "visibility": "private",
       "freshness": "fresh",
