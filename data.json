@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T03:28:18.535Z",
+  "generatedAt": "2026-12-15T04:14:36.007Z",
   "owner": "sortilege-inc",
   "counts": {
-    "tracked": 136,
+    "tracked": 176,
     "org": 176,
-    "untracked": 40,
+    "untracked": 0,
     "accessLimited": 0,
-    "openTasks": 249,
+    "openTasks": 329,
     "backlogRepos": 2,
     "errors": 0
   },
@@ -126,6 +126,49 @@
           "priority": 3,
           "tags": [
             "docs"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "npc-tarot": {
+      "slug": "npc-tarot",
+      "description": "NPC Tarot",
+      "pushedAt": "2026-12-03T15:08:03Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
           ],
           "source": "standards"
         },
@@ -400,6 +443,92 @@
         }
       ]
     },
+    "titterpig-index": {
+      "slug": "titterpig-index",
+      "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
+      "pushedAt": "2026-12-15T03:26:47Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "titterpig-viewer": {
+      "slug": "titterpig-viewer",
+      "description": "Local web viewer for titterpig DSL files: linked rich text, hash links, search",
+      "pushedAt": "2026-12-12T20:37:36Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "titterpig-dsl-aegean": {
       "slug": "titterpig-dsl-aegean",
       "description": "Aegean",
@@ -408,6 +537,49 @@
       "visibility": "private",
       "defaultBranch": "main",
       "language": "Shell",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "titterpig-dsl-arkhamhorror": {
+      "slug": "titterpig-dsl-arkhamhorror",
+      "description": "Arkham Horror RPG (Edge Studio) in the Titterpig DSL, spec 0.6",
+      "pushedAt": "2026-12-13T20:54:23Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Arc",
       "license": null,
       "declaredLicense": null,
       "topics": [],
@@ -544,6 +716,49 @@
         }
       ]
     },
+    "titterpig-dsl-beechersbibles": {
+      "slug": "titterpig-dsl-beechersbibles",
+      "description": "Beecher's Bibles in the Titterpig DSL (spec 0.6)",
+      "pushedAt": "2026-12-13T20:54:30Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "titterpig-dsl-callofcthulhu7e": {
       "slug": "titterpig-dsl-callofcthulhu7e",
       "description": "Titterpig Call of Cthulhu 7e",
@@ -629,6 +844,92 @@
       "visibility": "private",
       "defaultBranch": "main",
       "language": "Arc",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "titterpig-dsl-cy_borg": {
+      "slug": "titterpig-dsl-cy_borg",
+      "description": "Cy_Borg",
+      "pushedAt": "2026-12-02T14:20:36Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "titterpig-dsl-cy_borg-3rdparty": {
+      "slug": "titterpig-dsl-cy_borg-3rdparty",
+      "description": "CY_BORG third-party material in Titterpig DSL (Speed Run)",
+      "pushedAt": "2026-11-17T16:13:51Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
       "license": null,
       "declaredLicense": null,
       "topics": [],
@@ -904,6 +1205,135 @@
         }
       ]
     },
+    "titterpig-dsl-eclipsephase1e": {
+      "slug": "titterpig-dsl-eclipsephase1e",
+      "description": "Eclipse Phase 1e",
+      "pushedAt": "2026-12-13T21:52:10Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Arc",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "titterpig-dsl-eclipsephase2e": {
+      "slug": "titterpig-dsl-eclipsephase2e",
+      "description": "Eclipse Phase Second Edition core rulebook in Titterpig DSL (spec 0.6)",
+      "pushedAt": "2026-12-13T21:52:07Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Shell",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "titterpig-dsl-followmedown": {
+      "slug": "titterpig-dsl-followmedown",
+      "description": "Follow Me Down (Drowning Moon Studios, 2022) in Titterpig DSL (spec 0.6)",
+      "pushedAt": "2026-12-13T21:51:59Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "titterpig-dsl-invisiblesun": {
       "slug": "titterpig-dsl-invisiblesun",
       "description": "Titterpig Invisible Sun",
@@ -1004,6 +1434,49 @@
       },
       "hasBacklog": false,
       "tasks": [
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "titterpig-dsl-lovecraftesque": {
+      "slug": "titterpig-dsl-lovecraftesque",
+      "description": "Lovecraftesque",
+      "pushedAt": "2026-11-29T20:29:08Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
         {
           "text": "Add a CI workflow",
           "done": false,
@@ -1359,6 +1832,49 @@
         }
       ]
     },
+    "titterpig-dsl-stonetop": {
+      "slug": "titterpig-dsl-stonetop",
+      "description": "Stonetop",
+      "pushedAt": "2026-12-03T22:28:42Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "titterpig-dsl-teeth": {
       "slug": "titterpig-dsl-teeth",
       "description": "TEETH",
@@ -1431,6 +1947,49 @@
           "priority": 3,
           "tags": [
             "docs"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "titterpig-dsl-fifthseason": {
+      "slug": "titterpig-dsl-fifthseason",
+      "description": "Titterpig DSL corpus: The Fifth Season (Green Ronin, AGE) at spec 0.6",
+      "pushedAt": "2026-12-15T03:22:17Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
           ],
           "source": "standards"
         },
@@ -1531,6 +2090,135 @@
         }
       ]
     },
+    "titterpig-dsl-things-we-become": {
+      "slug": "titterpig-dsl-things-we-become",
+      "description": "The Things We Become",
+      "pushedAt": "2026-12-01T01:05:01Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "titterpig-dsl-weirdofhali": {
+      "slug": "titterpig-dsl-weirdofhali",
+      "description": null,
+      "pushedAt": "2026-12-13T20:54:26Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "titterpig-dsl-thousandyearvampire": {
+      "slug": "titterpig-dsl-thousandyearvampire",
+      "description": "Thousand Year Vampire",
+      "pushedAt": "2026-11-28T20:06:53Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "titterpig-dsl-troika": {
       "slug": "titterpig-dsl-troika",
       "description": "Troika",
@@ -1582,6 +2270,49 @@
       "visibility": "private",
       "defaultBranch": "main",
       "language": "Arc",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "titterpig-dsl-underhollowhills": {
+      "slug": "titterpig-dsl-underhollowhills",
+      "description": "Under Hollow Hills, The Wolf King's Son and In Dreaming Avalon in Titterpig DSL spec 0.6",
+      "pushedAt": "2026-12-13T21:52:03Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
       "license": null,
       "declaredLicense": null,
       "topics": [],
@@ -1694,10 +2425,139 @@
         }
       ]
     },
+    "titterpig-dsl-wield": {
+      "slug": "titterpig-dsl-wield",
+      "description": "Wield: Chronicle of the Vatcha in the Titterpig DSL (spec 0.6)",
+      "pushedAt": "2026-12-13T20:54:37Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "titterpig-dsl-yazebasbedbreakfast": {
+      "slug": "titterpig-dsl-yazebasbedbreakfast",
+      "description": "Yazeba's Bed & Breakfast in Titterpig DSL (spec 0.6)",
+      "pushedAt": "2026-12-05T14:16:44Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": true,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "sortilege-vtt-aegean": {
       "slug": "sortilege-vtt-aegean",
       "description": "Aegean VTT",
       "pushedAt": "2026-12-14T23:48:55Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "sortilege-vtt-arkhamhorror": {
+      "slug": "sortilege-vtt-arkhamhorror",
+      "description": "Sortilege VTT for Arkham Horror RPG, generated from titterpig-dsl-arkhamhorror",
+      "pushedAt": "2026-12-14T23:48:59Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -1789,6 +2649,49 @@
         }
       ]
     },
+    "sortilege-vtt-beechersbibles": {
+      "slug": "sortilege-vtt-beechersbibles",
+      "description": "Sortilege VTT for Beecher's Bibles, generated from titterpig-dsl-beechersbibles",
+      "pushedAt": "2026-12-14T23:49:03Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "sortilege-vtt-cityofwinter": {
       "slug": "sortilege-vtt-cityofwinter",
       "description": "City of Winter — the family's table, the atlas and the traditions, played by everyone (Sortilege VTT family)",
@@ -1836,6 +2739,49 @@
       "slug": "sortilege-vtt-coyotecrow",
       "description": "Coyote & Crow VTT",
       "pushedAt": "2026-12-14T23:49:12Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "sortilege-vtt-cyborg": {
+      "slug": "sortilege-vtt-cyborg",
+      "description": "CY_BORG virtual tabletop (Speed Run)",
+      "pushedAt": "2026-12-14T23:49:15Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2004,6 +2950,135 @@
         }
       ]
     },
+    "sortilege-vtt-eclipsephase1e": {
+      "slug": "sortilege-vtt-eclipsephase1e",
+      "description": "Eclipse Phase 1e VTT",
+      "pushedAt": "2026-12-14T23:49:32Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "sortilege-vtt-eclipsephase2e": {
+      "slug": "sortilege-vtt-eclipsephase2e",
+      "description": "Eclipse Phase Second Edition VTT (Sortilege)",
+      "pushedAt": "2026-12-14T23:49:36Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "sortilege-vtt-followmedown": {
+      "slug": "sortilege-vtt-followmedown",
+      "description": "Sortilege VTT for Follow Me Down, generated from titterpig-dsl-followmedown",
+      "pushedAt": "2026-12-14T23:49:40Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "sortilege-vtt-invisiblesun": {
       "slug": "sortilege-vtt-invisiblesun",
       "description": "Invisible Sun VTT",
@@ -2090,6 +3165,49 @@
         }
       ]
     },
+    "sortilege-vtt-lovecraftesque": {
+      "slug": "sortilege-vtt-lovecraftesque",
+      "description": "Sortilege VTT for Lovecraftesque, generated from titterpig-dsl-lovecraftesque",
+      "pushedAt": "2026-12-14T23:49:54Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "sortilege-vtt-marvelmultiverse": {
       "slug": "sortilege-vtt-marvelmultiverse",
       "description": "Marvel Multiverse RPG VTT",
@@ -2133,10 +3251,139 @@
         }
       ]
     },
+    "sortilege-vtt-pendragon5e": {
+      "slug": "sortilege-vtt-pendragon5e",
+      "description": "Sortilege VTT for Pendragon 5th edition, generated from titterpig-dsl-pendragon5e",
+      "pushedAt": "2026-12-14T23:50:02Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "sortilege-vtt-pendragon6e": {
       "slug": "sortilege-vtt-pendragon6e",
       "description": "Pendragon 6e VTT",
       "pushedAt": "2026-12-14T23:50:06Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "sortilege-vtt-root": {
+      "slug": "sortilege-vtt-root",
+      "description": "Sortilege VTT for Root: The Roleplaying Game, generated from titterpig-dsl-root",
+      "pushedAt": "2026-12-14T23:50:10Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "sortilege-vtt-stonetop": {
+      "slug": "sortilege-vtt-stonetop",
+      "description": "Stonetop VTT on the Titterpig DSL corpus",
+      "pushedAt": "2026-12-14T23:50:14Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2262,6 +3509,92 @@
         }
       ]
     },
+    "sortilege-vtt-thingswebecome": {
+      "slug": "sortilege-vtt-thingswebecome",
+      "description": null,
+      "pushedAt": "2026-12-14T23:50:22Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "sortilege-vtt-thousandyearvampire": {
+      "slug": "sortilege-vtt-thousandyearvampire",
+      "description": "Thousand Year Old Vampire: a solo play surface over the Titterpig DSL corpus",
+      "pushedAt": "2026-12-14T23:50:26Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "sortilege-vtt-troika": {
       "slug": "sortilege-vtt-troika",
       "description": "Troika VTT",
@@ -2348,10 +3681,96 @@
         }
       ]
     },
+    "sortilege-vtt-wield": {
+      "slug": "sortilege-vtt-wield",
+      "description": "Sortilege VTT for Wield, generated from titterpig-dsl-wield",
+      "pushedAt": "2026-12-14T23:50:43Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "campaign-builder": {
+      "slug": "campaign-builder",
+      "description": null,
+      "pushedAt": "2026-12-13T21:12:54Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-12-15T03:28:08Z",
+      "pushedAt": "2026-12-15T04:14:24Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -2366,7 +3785,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-12-15T03:28:11Z",
+        "created_at": "2026-12-15T04:14:27Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -3145,6 +4564,49 @@
       "topics": [],
       "hasIssues": true,
       "freshness": "active",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "vote": {
+      "slug": "vote",
+      "description": "Vote for Upcoming Events",
+      "pushedAt": "2026-12-14T16:37:13Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
       "isDslCorpus": false,
       "openItems": 0,
       "lastRun": null,
@@ -4158,6 +5620,49 @@
         }
       ]
     },
+    "tccon26": {
+      "slug": "tccon26",
+      "description": "Twin Cities Con 2026",
+      "pushedAt": "2026-12-10T03:28:14Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "ragtime": {
       "slug": "ragtime",
       "description": "RAG Setup",
@@ -4910,6 +6415,49 @@
         }
       ]
     },
+    "gibbous-moon-finale": {
+      "slug": "gibbous-moon-finale",
+      "description": "A Gibbous Moon Over Constantinople, the finale — an instance of sortilege-vtt-dnd5e",
+      "pushedAt": "2026-12-04T22:27:18Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "collateral": {
       "slug": "collateral",
       "description": "Collateral",
@@ -5091,6 +6639,135 @@
         }
       ]
     },
+    "perihelion": {
+      "slug": "perihelion",
+      "description": "Perihelion — an Eclipse Phase 2e campaign (Sortilege)",
+      "pushedAt": "2026-12-14T23:53:53Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "at-the-wolds-end": {
+      "slug": "at-the-wolds-end",
+      "description": "At the Wold's End: a Stonetop campaign, an instance of sortilege-vtt-stonetop",
+      "pushedAt": "2026-12-14T23:53:39Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
+    "daemmerung": {
+      "slug": "daemmerung",
+      "description": null,
+      "pushedAt": "2026-11-29T01:17:10Z",
+      "archived": false,
+      "visibility": "private",
+      "defaultBranch": "main",
+      "language": "Python",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
+      "freshness": "fresh",
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
+    },
     "war-of-princes": {
       "slug": "war-of-princes",
       "description": "Vampire: the Dark Ages - War of Princes",
@@ -5171,7 +6848,7 @@
     "fragilepeace": {
       "slug": "fragilepeace",
       "description": "The Fragile Peace",
-      "pushedAt": "2026-12-14T23:53:23Z",
+      "pushedAt": "2026-12-15T04:12:32Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -5604,369 +7281,51 @@
           "source": "standards"
         }
       ]
-    }
-  },
-  "untracked": [
-    {
-      "slug": "titterpig-index",
-      "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
-      "pushedAt": "2026-12-15T03:26:47Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
     },
-    {
-      "slug": "titterpig-dsl-fifthseason",
-      "description": "Titterpig DSL corpus: The Fifth Season (Green Ronin, AGE) at spec 0.6",
-      "pushedAt": "2026-12-15T03:22:17Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "perihelion",
-      "description": "Perihelion — an Eclipse Phase 2e campaign (Sortilege)",
-      "pushedAt": "2026-12-14T23:53:53Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
+    "thousand-year-vampire": {
       "slug": "thousand-year-vampire",
       "description": "Ruslana: a game of Thousand Year Old Vampire (instance of sortilege-vtt-thousandyearvampire)",
       "pushedAt": "2026-12-14T23:53:44Z",
       "archived": false,
       "visibility": "private",
+      "defaultBranch": "main",
+      "language": "JavaScript",
+      "license": null,
+      "declaredLicense": null,
+      "topics": [],
+      "hasIssues": true,
       "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "at-the-wolds-end",
-      "description": "At the Wold's End: a Stonetop campaign, an instance of sortilege-vtt-stonetop",
-      "pushedAt": "2026-12-14T23:53:39Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-wield",
-      "description": "Sortilege VTT for Wield, generated from titterpig-dsl-wield",
-      "pushedAt": "2026-12-14T23:50:43Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-thousandyearvampire",
-      "description": "Thousand Year Old Vampire: a solo play surface over the Titterpig DSL corpus",
-      "pushedAt": "2026-12-14T23:50:26Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-thingswebecome",
-      "description": null,
-      "pushedAt": "2026-12-14T23:50:22Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-stonetop",
-      "description": "Stonetop VTT on the Titterpig DSL corpus",
-      "pushedAt": "2026-12-14T23:50:14Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-root",
-      "description": "Sortilege VTT for Root: The Roleplaying Game, generated from titterpig-dsl-root",
-      "pushedAt": "2026-12-14T23:50:10Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-pendragon5e",
-      "description": "Sortilege VTT for Pendragon 5th edition, generated from titterpig-dsl-pendragon5e",
-      "pushedAt": "2026-12-14T23:50:02Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-lovecraftesque",
-      "description": "Sortilege VTT for Lovecraftesque, generated from titterpig-dsl-lovecraftesque",
-      "pushedAt": "2026-12-14T23:49:54Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-followmedown",
-      "description": "Sortilege VTT for Follow Me Down, generated from titterpig-dsl-followmedown",
-      "pushedAt": "2026-12-14T23:49:40Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-eclipsephase2e",
-      "description": "Eclipse Phase Second Edition VTT (Sortilege)",
-      "pushedAt": "2026-12-14T23:49:36Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-eclipsephase1e",
-      "description": "Eclipse Phase 1e VTT",
-      "pushedAt": "2026-12-14T23:49:32Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-cyborg",
-      "description": "CY_BORG virtual tabletop (Speed Run)",
-      "pushedAt": "2026-12-14T23:49:15Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-beechersbibles",
-      "description": "Sortilege VTT for Beecher's Bibles, generated from titterpig-dsl-beechersbibles",
-      "pushedAt": "2026-12-14T23:49:03Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-arkhamhorror",
-      "description": "Sortilege VTT for Arkham Horror RPG, generated from titterpig-dsl-arkhamhorror",
-      "pushedAt": "2026-12-14T23:48:59Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "vote",
-      "description": "Vote for Upcoming Events",
-      "pushedAt": "2026-12-14T16:37:13Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "titterpig-dsl-eclipsephase1e",
-      "description": "Eclipse Phase 1e",
-      "pushedAt": "2026-12-13T21:52:10Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "titterpig-dsl-eclipsephase2e",
-      "description": "Eclipse Phase Second Edition core rulebook in Titterpig DSL (spec 0.6)",
-      "pushedAt": "2026-12-13T21:52:07Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "titterpig-dsl-underhollowhills",
-      "description": "Under Hollow Hills, The Wolf King's Son and In Dreaming Avalon in Titterpig DSL spec 0.6",
-      "pushedAt": "2026-12-13T21:52:03Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "titterpig-dsl-followmedown",
-      "description": "Follow Me Down (Drowning Moon Studios, 2022) in Titterpig DSL (spec 0.6)",
-      "pushedAt": "2026-12-13T21:51:59Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "campaign-builder",
-      "description": null,
-      "pushedAt": "2026-12-13T21:12:54Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "titterpig-dsl-wield",
-      "description": "Wield: Chronicle of the Vatcha in the Titterpig DSL (spec 0.6)",
-      "pushedAt": "2026-12-13T20:54:37Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "titterpig-dsl-beechersbibles",
-      "description": "Beecher's Bibles in the Titterpig DSL (spec 0.6)",
-      "pushedAt": "2026-12-13T20:54:30Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "titterpig-dsl-weirdofhali",
-      "description": null,
-      "pushedAt": "2026-12-13T20:54:26Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "titterpig-dsl-arkhamhorror",
-      "description": "Arkham Horror RPG (Edge Studio) in the Titterpig DSL, spec 0.6",
-      "pushedAt": "2026-12-13T20:54:23Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "titterpig-viewer",
-      "description": "Local web viewer for titterpig DSL files: linked rich text, hash links, search",
-      "pushedAt": "2026-12-12T20:37:36Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "tccon26",
-      "description": "Twin Cities Con 2026",
-      "pushedAt": "2026-12-10T03:28:14Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "titterpig-dsl-yazebasbedbreakfast",
-      "description": "Yazeba's Bed & Breakfast in Titterpig DSL (spec 0.6)",
-      "pushedAt": "2026-12-05T14:16:44Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "gibbous-moon-finale",
-      "description": "A Gibbous Moon Over Constantinople, the finale — an instance of sortilege-vtt-dnd5e",
-      "pushedAt": "2026-12-04T22:27:18Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "titterpig-dsl-stonetop",
-      "description": "Stonetop",
-      "pushedAt": "2026-12-03T22:28:42Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "npc-tarot",
-      "description": "NPC Tarot",
-      "pushedAt": "2026-12-03T15:08:03Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "titterpig-dsl-cy_borg",
-      "description": "Cy_Borg",
-      "pushedAt": "2026-12-02T14:20:36Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "titterpig-dsl-things-we-become",
-      "description": "The Things We Become",
-      "pushedAt": "2026-12-01T01:05:01Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "titterpig-dsl-lovecraftesque",
-      "description": "Lovecraftesque",
-      "pushedAt": "2026-11-29T20:29:08Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "daemmerung",
-      "description": null,
-      "pushedAt": "2026-11-29T01:17:10Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "titterpig-dsl-thousandyearvampire",
-      "description": "Thousand Year Vampire",
-      "pushedAt": "2026-11-28T20:06:53Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
-    },
-    {
-      "slug": "titterpig-dsl-cy_borg-3rdparty",
-      "description": "CY_BORG third-party material in Titterpig DSL (Speed Run)",
-      "pushedAt": "2026-11-17T16:13:51Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": true
+      "isDslCorpus": false,
+      "openItems": 0,
+      "lastRun": null,
+      "standards": {
+        "readme": true,
+        "license": false,
+        "ci": false
+      },
+      "hasBacklog": false,
+      "tasks": [
+        {
+          "text": "Add a LICENSE",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "standards"
+          ],
+          "source": "standards"
+        },
+        {
+          "text": "Add a CI workflow",
+          "done": false,
+          "priority": 3,
+          "tags": [
+            "ci"
+          ],
+          "source": "standards"
+        }
+      ]
     }
-  ],
+  },
+  "untracked": [],
   "errors": []
 }
