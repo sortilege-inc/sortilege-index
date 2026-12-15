@@ -13,7 +13,8 @@
           "projects": [
             { "name": "Bellum Arborem", "desc": "Companion web app for the Root roleplaying game.", "repo": "bellum-arborem", "status": "Active" },
             { "name": "Istya", "desc": "The One Ring 2e — company, character & adversary app.", "repo": "istya" },
-            { "name": "Arcs 2026", "desc": "Arcs narrative playthrough.", "repo": "arcs-2026", "license": "Proprietary" }
+            { "name": "Arcs 2026", "desc": "Arcs narrative playthrough.", "repo": "arcs-2026", "license": "Proprietary" },
+            { "name": "NPC Tarot", "desc": "78-card NPC tarot: reader page and JSON API.", "repo": "npc-tarot" }
           ]
         },
         {
@@ -26,7 +27,9 @@
             { "name": "Sublime TTRPG Syntax", "desc": "Titterpig syntax highlighting for Sublime Text.", "repo": "sublime-ttrpg-syntax", "license": "GPL-3.0" },
             { "name": "Titterpig Rules Lawyer", "desc": "", "repo": "titterpig-rules-lawyer", "license": "MPL-2.0" },
             { "name": "Titterpig Doublecheck", "desc": "PDF-source verifier for converted corpora.", "repo": "titterpig-doublecheck" },
-            { "name": "L5R Lore", "desc": "Searchable L5R wiki index; backs the L5R5e VTT's GM Lore pane.", "repo": "l5r-lore" }
+            { "name": "L5R Lore", "desc": "Searchable L5R wiki index; backs the L5R5e VTT's GM Lore pane.", "repo": "l5r-lore" },
+            { "name": "Titterpig Index", "desc": "Generated index of every corpus, VTT, instance and utility, with its DSL version.", "repo": "titterpig-index" },
+            { "name": "Titterpig Viewer", "desc": "Local reader for DSL files: linked text, hash links, search.", "repo": "titterpig-viewer" }
           ]
         },
         {
@@ -34,20 +37,28 @@
           "blurb": "Rules corpora encoded in the Titterpig DSL, one repo per game (and per 3rd-party set).",
           "projects": [
             { "name": "DSL · Aegean", "desc": "Aegean rules corpus.", "repo": "titterpig-dsl-aegean", "status": "0.5-compliant" },
+            { "name": "DSL · Arkham Horror", "desc": "Arkham Horror RPG (Edge Studio) rules corpus.", "repo": "titterpig-dsl-arkhamhorror" },
             { "name": "DSL · Ars Magica (3rd-party)", "desc": "Ars Magica (3rd-party) rules corpus.", "repo": "titterpig-dsl-arm5e-3rdparty", "status": "0.5-compliant" },
             { "name": "DSL · Ars Magica 5e", "desc": "Ars Magica 5th Edition rules corpus.", "repo": "titterpig-dsl-arm5e", "license": "Per-file", "status": "0.5-compliant" },
+            { "name": "DSL · Beecher's Bibles", "desc": "Beecher's Bibles rules corpus.", "repo": "titterpig-dsl-beechersbibles" },
             { "name": "DSL · Call of Cthulhu 7e", "desc": "Call of Cthulhu 7th Edition rules corpus.", "repo": "titterpig-dsl-callofcthulhu7e", "license": "Per-file", "status": "0.5-compliant" },
             { "name": "DSL · Coyote & Crow", "desc": "Coyote & Crow rules corpus.", "repo": "titterpig-dsl-coyotecrow", "status": "0.5-compliant" },
             { "name": "DSL · Curseborne", "desc": "Curseborne rules corpus.", "repo": "titterpig-dsl-curseborne", "status": "0.5-compliant" },
+            { "name": "DSL · CY_BORG", "desc": "CY_BORG rules corpus.", "repo": "titterpig-dsl-cy_borg" },
+            { "name": "DSL · CY_BORG (3rd-party)", "desc": "Third-party CY_BORG content — Speed Run.", "repo": "titterpig-dsl-cy_borg-3rdparty" },
             { "name": "DSL · D&D 2024 (5.2.1)", "desc": "Dungeons & Dragons 2024 (SRD 5.2.1) rules corpus.", "repo": "titterpig-dsl-dnd5.5e", "license": "CC-BY-4.0", "status": "0.5-compliant" },
             { "name": "DSL · D&D 5e", "desc": "Dungeons & Dragons 5th Edition rules corpus.", "repo": "titterpig-dsl-dnd5e", "license": "Per-file", "status": "0.5-compliant" },
             { "name": "DSL · D&D 5e (3rd-party)", "desc": "Third-party D&D 5e content — Historica Arcanum: The City of Crescent.", "repo": "titterpig-dsl-dnd5e-3rdparty", "license": "Per-file" },
             { "name": "DSL · Daggerheart", "desc": "Daggerheart rules corpus.", "repo": "titterpig-dsl-daggerheart", "license": "Per-file", "status": "0.5-compliant" },
             { "name": "DSL · Daggerheart (3rd-party)", "desc": "Daggerheart (3rd-party) rules corpus.", "repo": "titterpig-dsl-daggerheart-3rdparty", "status": "0.5-compliant" },
             { "name": "DSL · Draw Steel", "desc": "Draw Steel rules corpus.", "repo": "titterpig-dsl-draw-steel", "license": "Per-file", "status": "0.5-compliant" },
+            { "name": "DSL · Eclipse Phase 1e", "desc": "Eclipse Phase 1st Edition rules corpus.", "repo": "titterpig-dsl-eclipsephase1e" },
+            { "name": "DSL · Eclipse Phase 2e", "desc": "Eclipse Phase 2nd Edition rules corpus.", "repo": "titterpig-dsl-eclipsephase2e" },
+            { "name": "DSL · Follow Me Down", "desc": "Follow Me Down rules corpus.", "repo": "titterpig-dsl-followmedown" },
             { "name": "DSL · Invisible Sun", "desc": "Invisible Sun rules corpus.", "repo": "titterpig-dsl-invisiblesun", "license": "Per-file", "status": "0.5-compliant" },
             { "name": "DSL · L5R 5e (3rd-party)", "desc": "Third-party Legend of the Five Rings 5e content.", "repo": "titterpig-dsl-l5r5e-3rdparty", "license": "Per-file", "status": "0.4-compliant" },
             { "name": "DSL · Legend of the Five Rings 5e", "desc": "L5R 5th Edition rules corpus.", "repo": "titterpig-dsl-l5r5e", "license": "Per-file", "status": "0.5-compliant" },
+            { "name": "DSL · Lovecraftesque", "desc": "Lovecraftesque rules corpus.", "repo": "titterpig-dsl-lovecraftesque" },
             { "name": "DSL · Marvel Multiverse", "desc": "Marvel Multiverse rules corpus.", "repo": "titterpig-dsl-marvelmultiverse", "status": "0.5-compliant" },
             { "name": "DSL · Modern AGE", "desc": "Placeholder repo — no content yet.", "repo": "titterpig-dsl-modernage", "status": "Draft" },
             { "name": "DSL · Monsterhearts 2e", "desc": "Placeholder repo — no content yet.", "repo": "titterpig-dsl-monsterhearts2e", "status": "Draft" },
@@ -56,14 +67,22 @@
             { "name": "DSL · Pendragon 6e", "desc": "Pendragon 6e rules corpus.", "repo": "titterpig-dsl-pendragon6e", "status": "0.5-compliant" },
             { "name": "DSL · Root", "desc": "Root RPG rules corpus.", "repo": "titterpig-dsl-root", "license": "Per-file", "status": "0.5-compliant" },
             { "name": "DSL · Seven Part Pact", "desc": "Placeholder repo — no content yet.", "repo": "titterpig-dsl-7pp", "status": "Draft" },
+            { "name": "DSL · Stonetop", "desc": "Stonetop rules corpus (Books I and II).", "repo": "titterpig-dsl-stonetop" },
             { "name": "DSL · TEETH", "desc": "TEETH rules corpus.", "repo": "titterpig-dsl-teeth", "status": "0.5-compliant" },
             { "name": "DSL · The Expanse", "desc": "The Expanse RPG rules corpus.", "repo": "titterpig-dsl-expanse", "license": "Per-file", "status": "0.4-compliant" },
+            { "name": "DSL · The Fifth Season", "desc": "The Fifth Season (Green Ronin, AGE) rules corpus.", "repo": "titterpig-dsl-fifthseason" },
             { "name": "DSL · The One Ring 2e", "desc": "The One Ring 2nd Edition rules corpus.", "repo": "titterpig-dsl-tor2e", "license": "Per-file", "status": "0.5-compliant" },
             { "name": "DSL · The One Ring 2e (3rd-party)", "desc": "Placeholder repo — no content yet.", "repo": "titterpig-dsl-tor2e-3rdparty", "status": "Draft" },
+            { "name": "DSL · The Things We Become", "desc": "The Things We Become rules corpus.", "repo": "titterpig-dsl-things-we-become" },
+            { "name": "DSL · The Weird of Hali", "desc": "The Weird of Hali rules corpus.", "repo": "titterpig-dsl-weirdofhali" },
+            { "name": "DSL · Thousand Year Old Vampire", "desc": "Thousand Year Old Vampire rules corpus.", "repo": "titterpig-dsl-thousandyearvampire" },
             { "name": "DSL · Troika!", "desc": "Troika! rules corpus.", "repo": "titterpig-dsl-troika", "status": "0.5-compliant" },
             { "name": "DSL · Troika! (3rd-party)", "desc": "Third-party Troika! books.", "repo": "titterpig-dsl-troika-3rdparty", "status": "0.5-compliant" },
+            { "name": "DSL · Under Hollow Hills", "desc": "Under Hollow Hills, The Wolf King's Son and In Dreaming Avalon rules corpus.", "repo": "titterpig-dsl-underhollowhills" },
             { "name": "DSL · Vampire 5e", "desc": "Vampire: The Masquerade 5e rules corpus.", "repo": "titterpig-dsl-vtm5e", "license": "Per-file", "status": "0.5-compliant" },
-            { "name": "DSL · Vampire 5e (3rd-party)", "desc": "Vampire 5e (3rd-party) rules corpus.", "repo": "titterpig-dsl-vtm5e-3rdparty", "status": "0.5-compliant" }
+            { "name": "DSL · Vampire 5e (3rd-party)", "desc": "Vampire 5e (3rd-party) rules corpus.", "repo": "titterpig-dsl-vtm5e-3rdparty", "status": "0.5-compliant" },
+            { "name": "DSL · Wield", "desc": "Wield: Chronicle of the Vatcha rules corpus.", "repo": "titterpig-dsl-wield" },
+            { "name": "DSL · Yazeba's Bed & Breakfast", "desc": "Yazeba's Bed & Breakfast rules corpus.", "repo": "titterpig-dsl-yazebasbedbreakfast" }
           ]
         },
         {
@@ -71,20 +90,34 @@
           "blurb": "The VTT engine family; campaign sites in the GM/Player tabs are instances of these.",
           "projects": [
             { "name": "VTT · Aegean", "desc": "Sortilege VTT engine for Aegean.", "repo": "sortilege-vtt-aegean" },
+            { "name": "VTT · Arkham Horror", "desc": "Sortilege VTT engine for Arkham Horror RPG.", "repo": "sortilege-vtt-arkhamhorror" },
             { "name": "VTT · Ars Magica (Definitive Edition)", "desc": "Sortilege VTT engine for Ars Magica (Definitive Edition).", "repo": "sortilege-vtt-arsmagica" },
+            { "name": "VTT · Beecher's Bibles", "desc": "Sortilege VTT engine for Beecher's Bibles.", "repo": "sortilege-vtt-beechersbibles" },
             { "name": "VTT · City of Winter", "desc": "City of Winter table — no GM; every seated player plays.", "repo": "sortilege-vtt-cityofwinter" },
             { "name": "VTT · Coyote & Crow", "desc": "Sortilege VTT engine for Coyote & Crow.", "repo": "sortilege-vtt-coyotecrow" },
+            { "name": "VTT · CY_BORG", "desc": "Sortilege VTT engine for CY_BORG (Speed Run).", "repo": "sortilege-vtt-cyborg" },
             { "name": "VTT · Daggerheart", "desc": "Sortilege VTT engine for Daggerheart.", "repo": "sortilege-vtt-daggerheart" },
             { "name": "VTT · D&D 5e", "desc": "Sortilege VTT engine for D&D 5e.", "repo": "sortilege-vtt-dnd5e" },
             { "name": "VTT · Draw Steel", "desc": "Sortilege VTT engine for Draw Steel.", "repo": "sortilege-vtt-drawsteel" },
+            { "name": "VTT · Eclipse Phase 1e", "desc": "Sortilege VTT engine for Eclipse Phase 1e.", "repo": "sortilege-vtt-eclipsephase1e" },
+            { "name": "VTT · Eclipse Phase 2e", "desc": "Sortilege VTT engine for Eclipse Phase 2e.", "repo": "sortilege-vtt-eclipsephase2e" },
+            { "name": "VTT · Follow Me Down", "desc": "Sortilege VTT engine for Follow Me Down.", "repo": "sortilege-vtt-followmedown" },
             { "name": "VTT · Invisible Sun", "desc": "Sortilege VTT engine for Invisible Sun.", "repo": "sortilege-vtt-invisiblesun" },
             { "name": "VTT · Legend of the Five Rings 5e", "desc": "Sortilege VTT engine for Legend of the Five Rings 5e.", "repo": "sortilege-vtt-l5r5e" },
+            { "name": "VTT · Lovecraftesque", "desc": "Sortilege VTT engine for Lovecraftesque.", "repo": "sortilege-vtt-lovecraftesque" },
             { "name": "VTT · Marvel Multiverse", "desc": "Sortilege VTT engine for Marvel Multiverse.", "repo": "sortilege-vtt-marvelmultiverse" },
+            { "name": "VTT · Pendragon 5e", "desc": "Sortilege VTT engine for Pendragon 5e.", "repo": "sortilege-vtt-pendragon5e" },
             { "name": "VTT · Pendragon 6e", "desc": "Sortilege VTT engine for Pendragon 6e.", "repo": "sortilege-vtt-pendragon6e" },
+            { "name": "VTT · Root", "desc": "Sortilege VTT engine for Root: The Roleplaying Game.", "repo": "sortilege-vtt-root" },
+            { "name": "VTT · Stonetop", "desc": "Sortilege VTT engine for Stonetop.", "repo": "sortilege-vtt-stonetop" },
             { "name": "VTT · TEETH", "desc": "Sortilege VTT engine for TEETH.", "repo": "sortilege-vtt-teeth" },
             { "name": "VTT · The One Ring 2e", "desc": "Sortilege VTT engine for The One Ring 2e.", "repo": "sortilege-vtt-tor2e" },
+            { "name": "VTT · The Things We Become", "desc": "Sortilege VTT engine for The Things We Become — no GM.", "repo": "sortilege-vtt-thingswebecome" },
+            { "name": "VTT · Thousand Year Old Vampire", "desc": "Solo play surface for Thousand Year Old Vampire.", "repo": "sortilege-vtt-thousandyearvampire" },
             { "name": "VTT · Troika!", "desc": "Sortilege VTT engine for Troika!.", "repo": "sortilege-vtt-troika" },
-            { "name": "VTT · Vampire: the Masquerade 5e", "desc": "Sortilege VTT engine for Vampire: the Masquerade 5e.", "repo": "sortilege-vtt-vtm5e" }
+            { "name": "VTT · Vampire: the Masquerade 5e", "desc": "Sortilege VTT engine for Vampire: the Masquerade 5e.", "repo": "sortilege-vtt-vtm5e" },
+            { "name": "VTT · Wield", "desc": "Sortilege VTT engine for Wield.", "repo": "sortilege-vtt-wield" },
+            { "name": "Campaign Builder", "desc": "Command-line tool that makes new campaign sites, as VTT instances or standalone.", "repo": "campaign-builder" }
           ]
         },
         {
@@ -114,7 +147,8 @@
             { "name": "Event Registration", "desc": "Event registration for sortilege.online.", "repo": "registration" },
             { "name": "L5R5e Pregens", "desc": "Legend of the Five Rings 5e pregenerated characters.", "repo": "sortilege-l5r5e-pregens" },
             { "name": "Schedule", "desc": "Booking page for schedule.sortilege.online.", "repo": "schedule" },
-            { "name": "Tokenizer", "desc": "Image in, round VTT token out: web app and CLI.", "repo": "tokenizer" }
+            { "name": "Tokenizer", "desc": "Image in, round VTT token out: web app and CLI.", "repo": "tokenizer" },
+            { "name": "Vote", "desc": "Campaign-pitch ballot for vote.sortilege.online.", "repo": "vote" }
           ]
         },
         {
@@ -190,7 +224,8 @@
             { "name": "Tentative: 2D Con Prime 2027", "desc": "2027 dates TBA · Bloomington, MN (2026 was Aug 21–23).", "web": "https://www.2dcon.net/" },
             { "name": "WPG RPG Con 2027", "desc": "2027 dates TBA · Winnipeg (2026 was May 1–3).", "web": "http://wpgrpgcon.com/" },
             { "name": "Tentative: Keycon 2027", "desc": "May 21–23, 2027 · Winnipeg.", "web": "https://keycon.org/" },
-            { "name": "Tentative: Game-itoba 2027", "desc": "Jan 29–31, 2027 · Manitoba.", "web": "https://game-itoba.ca/" }
+            { "name": "Tentative: Game-itoba 2027", "desc": "Jan 29–31, 2027 · Manitoba.", "web": "https://game-itoba.ca/" },
+            { "name": "Twin Cities Con 2026 — GM hub", "desc": "Nov 20–22, 2026 · Minneapolis. Four games on one site (TEETH, Eclipse Phase, CY_BORG, The Things We Become).", "repo": "tccon26" }
           ]
         },
         {
@@ -234,7 +269,8 @@
             { "name": "Fall of London", "desc": "Renegade's published VtM5e chronicle, 2023–24 (VtM5e VTT instance).", "repo": "fall-of-london-2023" },
             { "name": "Banes of Beleriand", "desc": "A The One Ring 2e campaign (TOR2e VTT instance).", "repo": "banes-of-beleriand", "status": "In Progress" },
             { "name": "Ptolus — Velvet Glove, Iron Fist", "desc": "A 2026 D&D 5e campaign in the City of Ptolus, archived (D&D 5e VTT instance).", "repo": "ptolus-velvet-glove-iron-fist" },
-            { "name": "The Fallow Season (Theros)", "desc": "A 2025 D&D 5e campaign on Theros (D&D 5e VTT instance).", "repo": "the-fallow-season" }
+            { "name": "The Fallow Season (Theros)", "desc": "A 2025 D&D 5e campaign on Theros (D&D 5e VTT instance).", "repo": "the-fallow-season" },
+            { "name": "A Gibbous Moon — the finale", "desc": "The finale table for A Gibbous Moon Over Constantinople (D&D 5e VTT instance).", "repo": "gibbous-moon-finale" }
           ]
         },
         {
@@ -244,7 +280,10 @@
             { "name": "Collateral", "desc": "", "repo": "collateral" },
             { "name": "Only Lovers Left Alive", "desc": "A two-character VtM5e play page.", "repo": "only-lovers-left-alive" },
             { "name": "The Fallow Season", "desc": "An Aegean campaign.", "repo": "the-fallow-season-aegean" },
-            { "name": "Blood Cotillion", "desc": "The TEETH one-shot under the 2024 rules (D&D 5e VTT instance).", "repo": "blood-cotillion" }
+            { "name": "Blood Cotillion", "desc": "The TEETH one-shot under the 2024 rules (D&D 5e VTT instance).", "repo": "blood-cotillion" },
+            { "name": "Perihelion", "desc": "A 2027 Eclipse Phase 2e campaign (Eclipse Phase 2e VTT instance).", "repo": "perihelion" },
+            { "name": "At the Wold's End", "desc": "A 2027 Stonetop campaign (Stonetop VTT instance).", "repo": "at-the-wolds-end" },
+            { "name": "Dämmerung", "desc": "A Call of Cthulhu 7e campaign in Weimar Berlin.", "repo": "daemmerung" }
           ]
         }
       ]
@@ -281,7 +320,8 @@
           "projects": [
             { "name": "Children of Fear", "desc": "A solo Call of Cthulhu campaign.", "repo": "children-of-fear", "license": "Proprietary", "status": "In Progress" },
             { "name": "Home Is Where We Make Our Fire", "desc": "Celenneth — a solo The One Ring 2e campaign.", "repo": "home-is-where-we-make-our-fire", "license": "Proprietary", "status": "In Progress" },
-            { "name": "Down In Yongardy", "desc": "A solo Troika! run (Troika! VTT instance).", "repo": "yongardy", "status": "In Progress" }
+            { "name": "Down In Yongardy", "desc": "A solo Troika! run (Troika! VTT instance).", "repo": "yongardy", "status": "In Progress" },
+            { "name": "Thousand Year Vampire", "desc": "A solo game of Thousand Year Old Vampire (TYOV VTT instance).", "repo": "thousand-year-vampire" }
           ]
         }
       ]
