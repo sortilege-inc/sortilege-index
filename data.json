@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T04:24:45.856Z",
+  "generatedAt": "2026-12-16T02:45:43.469Z",
   "owner": "sortilege-inc",
   "counts": {
     "tracked": 176,
-    "org": 176,
-    "untracked": 0,
+    "org": 177,
+    "untracked": 1,
     "accessLimited": 0,
     "openTasks": 329,
     "backlogRepos": 2,
@@ -224,7 +224,7 @@
     "titterpig-synthesist": {
       "slug": "titterpig-synthesist",
       "description": "Titterpig Synthesist",
-      "pushedAt": "2026-12-15T03:23:08Z",
+      "pushedAt": "2026-12-15T15:16:39Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -258,7 +258,7 @@
     "titterpig-dsl": {
       "slug": "titterpig-dsl",
       "description": "A Domain Specific Language for encoding Tabletop Roleplaying Game Sourcebooks",
-      "pushedAt": "2026-12-13T23:07:04Z",
+      "pushedAt": "2026-12-15T15:20:25Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -446,7 +446,7 @@
     "titterpig-index": {
       "slug": "titterpig-index",
       "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
-      "pushedAt": "2026-12-15T03:26:47Z",
+      "pushedAt": "2026-12-15T15:17:18Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2557,7 +2557,7 @@
     "sortilege-vtt-arkhamhorror": {
       "slug": "sortilege-vtt-arkhamhorror",
       "description": "Sortilege VTT for Arkham Horror RPG, generated from titterpig-dsl-arkhamhorror",
-      "pushedAt": "2026-12-14T23:48:59Z",
+      "pushedAt": "2026-12-16T01:51:00Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3125,7 +3125,7 @@
     "sortilege-vtt-l5r5e": {
       "slug": "sortilege-vtt-l5r5e",
       "description": "Legend of the Five Rings 5e VTT",
-      "pushedAt": "2026-12-14T23:49:48Z",
+      "pushedAt": "2026-12-15T15:35:07Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3770,7 +3770,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-12-15T04:24:35Z",
+      "pushedAt": "2026-12-15T04:25:53Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -3785,7 +3785,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-12-15T04:24:38Z",
+        "created_at": "2026-12-16T02:45:28Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -4171,7 +4171,7 @@
     "dossiers": {
       "slug": "dossiers",
       "description": "Deep dives on constructed player characters",
-      "pushedAt": "2026-12-14T19:42:06Z",
+      "pushedAt": "2026-12-16T01:50:57Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6083,7 +6083,7 @@
     "portents-and-fortunes": {
       "slug": "portents-and-fortunes",
       "description": "Portents & Fortunes",
-      "pushedAt": "2026-12-14T23:53:31Z",
+      "pushedAt": "2026-12-15T15:39:00Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6169,7 +6169,7 @@
     "the-bushi-oni": {
       "slug": "the-bushi-oni",
       "description": "The Bushi Oni",
-      "pushedAt": "2026-12-14T23:52:51Z",
+      "pushedAt": "2026-12-15T15:38:55Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6848,7 +6848,7 @@
     "fragilepeace": {
       "slug": "fragilepeace",
       "description": "The Fragile Peace",
-      "pushedAt": "2026-12-15T04:12:32Z",
+      "pushedAt": "2026-12-15T15:38:51Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -7326,6 +7326,16 @@
       ]
     }
   },
-  "untracked": [],
+  "untracked": [
+    {
+      "slug": "titterpig-dsl-die",
+      "description": "DIE: The Roleplaying Game in the Titterpig DSL (spec 0.6)",
+      "pushedAt": "2026-12-15T15:16:23Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
+    }
+  ],
   "errors": []
 }
