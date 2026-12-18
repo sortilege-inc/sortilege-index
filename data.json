@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T13:56:33.892Z",
+  "generatedAt": "2026-12-18T13:35:22.558Z",
   "owner": "sortilege-inc",
   "counts": {
     "tracked": 176,
-    "org": 177,
-    "untracked": 1,
+    "org": 180,
+    "untracked": 4,
     "accessLimited": 0,
     "openTasks": 329,
     "backlogRepos": 2,
@@ -224,7 +224,7 @@
     "titterpig-synthesist": {
       "slug": "titterpig-synthesist",
       "description": "Titterpig Synthesist",
-      "pushedAt": "2026-12-15T15:16:39Z",
+      "pushedAt": "2026-12-18T11:05:37Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -258,7 +258,7 @@
     "titterpig-dsl": {
       "slug": "titterpig-dsl",
       "description": "A Domain Specific Language for encoding Tabletop Roleplaying Game Sourcebooks",
-      "pushedAt": "2026-12-15T15:20:25Z",
+      "pushedAt": "2026-12-18T00:52:56Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -446,7 +446,7 @@
     "titterpig-index": {
       "slug": "titterpig-index",
       "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
-      "pushedAt": "2026-12-17T08:38:35Z",
+      "pushedAt": "2026-12-18T11:05:54Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -934,7 +934,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -1371,7 +1371,7 @@
     "titterpig-dsl-l5r5e-3rdparty": {
       "slug": "titterpig-dsl-l5r5e-3rdparty",
       "description": "Titterpig Legend of the Five Rings 5e Third Party",
-      "pushedAt": "2026-11-23T09:00:25Z",
+      "pushedAt": "2026-12-18T00:53:02Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2351,7 +2351,7 @@
     "titterpig-dsl-vtm5e": {
       "slug": "titterpig-dsl-vtm5e",
       "description": "Vampire: the Masquerade 5th Edition - Titterpig DSL Implementation",
-      "pushedAt": "2026-12-13T23:07:02Z",
+      "pushedAt": "2026-12-17T21:48:28Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3641,7 +3641,7 @@
     "sortilege-vtt-vtm5e": {
       "slug": "sortilege-vtt-vtm5e",
       "description": "Vampire: the Masquerade 5e VTT",
-      "pushedAt": "2026-12-14T23:50:39Z",
+      "pushedAt": "2026-12-18T00:55:23Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3770,7 +3770,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-12-16T17:46:07Z",
+      "pushedAt": "2026-12-17T13:57:47Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -3785,7 +3785,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-12-17T13:56:27Z",
+        "created_at": "2026-12-18T13:34:50Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -6135,7 +6135,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": false,
       "openItems": 0,
       "lastRun": null,
@@ -6246,7 +6246,7 @@
     "fall-of-london-2023": {
       "slug": "fall-of-london-2023",
       "description": "Fall of London",
-      "pushedAt": "2026-12-14T23:53:15Z",
+      "pushedAt": "2026-12-18T01:00:19Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6771,7 +6771,7 @@
     "war-of-princes": {
       "slug": "war-of-princes",
       "description": "Vampire: the Dark Ages - War of Princes",
-      "pushedAt": "2026-12-14T23:52:59Z",
+      "pushedAt": "2026-12-18T01:00:22Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -7002,7 +7002,7 @@
     "blood-and-other-drugs": {
       "slug": "blood-and-other-drugs",
       "description": "Blood & Other Drugs",
-      "pushedAt": "2026-12-14T23:53:06Z",
+      "pushedAt": "2026-12-18T01:00:16Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -7045,7 +7045,7 @@
     "physician-heal-thyself": {
       "slug": "physician-heal-thyself",
       "description": "Physician Heal Thyself",
-      "pushedAt": "2026-12-14T23:52:47Z",
+      "pushedAt": "2026-12-18T01:00:12Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -7327,6 +7327,33 @@
     }
   },
   "untracked": [
+    {
+      "slug": "titterpig-dsl-dune2d20",
+      "description": "Dune: Adventures in the Imperium (2d20) in Titterpig DSL spec 0.6",
+      "pushedAt": "2026-12-18T11:05:28Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
+    },
+    {
+      "slug": "titterpig-dsl-wta5e",
+      "description": null,
+      "pushedAt": "2026-12-18T02:03:55Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
+    },
+    {
+      "slug": "titterpig-dsl-wod5e",
+      "description": null,
+      "pushedAt": "2026-12-17T20:31:31Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
+    },
     {
       "slug": "titterpig-dsl-die",
       "description": "DIE: The Roleplaying Game in the Titterpig DSL (spec 0.6)",
