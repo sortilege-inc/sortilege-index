@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T12:54:51.052Z",
+  "generatedAt": "2026-12-20T13:00:16.984Z",
   "owner": "sortilege-inc",
   "counts": {
     "tracked": 176,
-    "org": 181,
-    "untracked": 5,
+    "org": 184,
+    "untracked": 8,
     "accessLimited": 0,
     "openTasks": 329,
     "backlogRepos": 2,
@@ -186,7 +186,7 @@
     "titterpig-mastra": {
       "slug": "titterpig-mastra",
       "description": null,
-      "pushedAt": "2026-12-18T21:35:54Z",
+      "pushedAt": "2026-12-20T05:15:00Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -224,7 +224,7 @@
     "titterpig-synthesist": {
       "slug": "titterpig-synthesist",
       "description": "Titterpig Synthesist",
-      "pushedAt": "2026-12-19T08:36:21Z",
+      "pushedAt": "2026-12-20T05:14:35Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -446,7 +446,7 @@
     "titterpig-index": {
       "slug": "titterpig-index",
       "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
-      "pushedAt": "2026-12-19T08:36:33Z",
+      "pushedAt": "2026-12-20T08:39:44Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -977,7 +977,7 @@
       "declaredLicense": "CC-BY-4.0",
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -3770,7 +3770,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-12-18T13:36:32Z",
+      "pushedAt": "2026-12-19T12:56:08Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -3785,7 +3785,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-12-19T12:54:34Z",
+        "created_at": "2026-12-20T12:59:44Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -6058,7 +6058,7 @@
       "declaredLicense": "Proprietary",
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": false,
       "openItems": 0,
       "lastRun": null,
@@ -7328,9 +7328,36 @@
   },
   "untracked": [
     {
+      "slug": "titterpig-dsl-dogsinthevineyard",
+      "description": null,
+      "pushedAt": "2026-12-20T05:14:03Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
+    },
+    {
+      "slug": "titterpig-dsl-mouseguard2e",
+      "description": "Mouse Guard RPG 2nd Edition in the Titterpig DSL (spec 0.6)",
+      "pushedAt": "2026-12-20T00:56:49Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
+    },
+    {
       "slug": "titterpig-dsl-dune2d20",
       "description": "Dune: Adventures in the Imperium (2d20) in Titterpig DSL spec 0.6",
-      "pushedAt": "2026-12-19T08:35:55Z",
+      "pushedAt": "2026-12-19T23:36:49Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
+    },
+    {
+      "slug": "titterpig-dsl-fateofthenorns",
+      "description": "Fate of the Norns in the Titterpig DSL (spec 0.6)",
+      "pushedAt": "2026-12-19T20:18:21Z",
       "archived": false,
       "visibility": "private",
       "freshness": "fresh",
