@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T14:45:25.990Z",
+  "generatedAt": "2026-12-23T14:36:39.918Z",
   "owner": "sortilege-inc",
   "counts": {
     "tracked": 176,
-    "org": 185,
-    "untracked": 9,
+    "org": 188,
+    "untracked": 12,
     "accessLimited": 0,
-    "openTasks": 329,
+    "openTasks": 328,
     "backlogRepos": 2,
     "errors": 0
   },
@@ -186,7 +186,7 @@
     "titterpig-mastra": {
       "slug": "titterpig-mastra",
       "description": null,
-      "pushedAt": "2026-12-22T04:11:01Z",
+      "pushedAt": "2026-12-22T21:43:05Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -224,7 +224,7 @@
     "titterpig-synthesist": {
       "slug": "titterpig-synthesist",
       "description": "Titterpig Synthesist",
-      "pushedAt": "2026-12-22T04:10:44Z",
+      "pushedAt": "2026-12-23T02:51:23Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -446,7 +446,7 @@
     "titterpig-index": {
       "slug": "titterpig-index",
       "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
-      "pushedAt": "2026-12-22T08:34:12Z",
+      "pushedAt": "2026-12-23T08:36:16Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -489,7 +489,7 @@
     "titterpig-viewer": {
       "slug": "titterpig-viewer",
       "description": "Local web viewer for titterpig DSL files: linked rich text, hash links, search",
-      "pushedAt": "2026-12-12T20:37:36Z",
+      "pushedAt": "2026-12-22T21:28:02Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -541,7 +541,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -1097,7 +1097,7 @@
       "declaredLicense": "Per-file",
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -1131,7 +1131,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -1724,7 +1724,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -2007,7 +2007,7 @@
     "titterpig-dsl-tor2e": {
       "slug": "titterpig-dsl-tor2e",
       "description": "The One Ring 2e Titterpig",
-      "pushedAt": "2026-12-21T14:45:27Z",
+      "pushedAt": "2026-12-23T14:11:41Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2136,7 +2136,7 @@
     "titterpig-dsl-weirdofhali": {
       "slug": "titterpig-dsl-weirdofhali",
       "description": null,
-      "pushedAt": "2026-12-13T20:54:26Z",
+      "pushedAt": "2026-12-22T23:31:17Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2231,7 +2231,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -2274,7 +2274,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -2394,7 +2394,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -3469,7 +3469,7 @@
     "sortilege-vtt-tor2e": {
       "slug": "sortilege-vtt-tor2e",
       "description": "The One Ring 2e",
-      "pushedAt": "2026-12-14T23:50:32Z",
+      "pushedAt": "2026-12-23T03:29:46Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3770,7 +3770,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-12-21T16:33:45Z",
+      "pushedAt": "2026-12-22T14:46:51Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -3785,7 +3785,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-12-22T14:45:14Z",
+        "created_at": "2026-12-23T14:36:29Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -4803,7 +4803,7 @@
     "gotd": {
       "slug": "gotd",
       "description": "Gods of the Dead",
-      "pushedAt": "2026-07-23T22:01:04Z",
+      "pushedAt": "2026-12-22T20:38:14Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -4812,7 +4812,7 @@
       "declaredLicense": "Proprietary",
       "topics": [],
       "hasIssues": true,
-      "freshness": "active",
+      "freshness": "fresh",
       "isDslCorpus": false,
       "openItems": 0,
       "lastRun": null,
@@ -4837,8 +4837,8 @@
     "gods-of-the-dead": {
       "slug": "gods-of-the-dead",
       "description": "Gods of the Dead",
-      "pushedAt": "2026-07-23T22:01:06Z",
-      "archived": false,
+      "pushedAt": "2026-12-22T18:32:58Z",
+      "archived": true,
       "visibility": "private",
       "defaultBranch": "main",
       "language": "TypeScript",
@@ -4846,7 +4846,7 @@
       "declaredLicense": "Proprietary",
       "topics": [],
       "hasIssues": true,
-      "freshness": "active",
+      "freshness": "archived",
       "isDslCorpus": false,
       "openItems": 1,
       "lastRun": null,
@@ -4856,17 +4856,7 @@
         "ci": false
       },
       "hasBacklog": false,
-      "tasks": [
-        {
-          "text": "Add a CI workflow",
-          "done": false,
-          "priority": 3,
-          "tags": [
-            "ci"
-          ],
-          "source": "standards"
-        }
-      ]
+      "tasks": []
     },
     "hope-fear-mythic-greece": {
       "slug": "hope-fear-mythic-greece",
@@ -7328,9 +7318,36 @@
   },
   "untracked": [
     {
+      "slug": "love-bites",
+      "description": null,
+      "pushedAt": "2026-12-23T14:03:10Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "sortilege-vtt-solarisarcanum",
+      "description": null,
+      "pushedAt": "2026-12-23T00:02:48Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "sortilege-vtt-weirdofhali",
+      "description": null,
+      "pushedAt": "2026-12-23T00:02:43Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
       "slug": "titterpig-dsl-solarisarcanum",
       "description": null,
-      "pushedAt": "2026-12-22T04:10:18Z",
+      "pushedAt": "2026-12-22T19:33:53Z",
       "archived": false,
       "visibility": "private",
       "freshness": "fresh",
