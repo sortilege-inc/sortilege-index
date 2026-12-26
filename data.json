@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T14:28:54.183Z",
+  "generatedAt": "2026-12-26T13:56:03.115Z",
   "owner": "sortilege-inc",
   "counts": {
     "tracked": 176,
-    "org": 190,
-    "untracked": 14,
+    "org": 199,
+    "untracked": 23,
     "accessLimited": 0,
-    "openTasks": 328,
+    "openTasks": 327,
     "backlogRepos": 2,
     "errors": 0
   },
@@ -186,7 +186,7 @@
     "titterpig-mastra": {
       "slug": "titterpig-mastra",
       "description": null,
-      "pushedAt": "2026-12-25T03:35:07Z",
+      "pushedAt": "2026-12-25T16:39:39Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -224,7 +224,7 @@
     "titterpig-synthesist": {
       "slug": "titterpig-synthesist",
       "description": "Titterpig Synthesist",
-      "pushedAt": "2026-12-25T03:35:02Z",
+      "pushedAt": "2026-12-26T00:04:36Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -446,7 +446,7 @@
     "titterpig-index": {
       "slug": "titterpig-index",
       "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
-      "pushedAt": "2026-12-25T08:36:18Z",
+      "pushedAt": "2026-12-26T08:33:03Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -1045,7 +1045,7 @@
     "titterpig-dsl-dnd5e-3rdparty": {
       "slug": "titterpig-dsl-dnd5e-3rdparty",
       "description": "Titterpig D&D 5e Third Party",
-      "pushedAt": "2026-12-14T19:16:23Z",
+      "pushedAt": "2026-12-25T22:39:31Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -1088,7 +1088,7 @@
     "titterpig-dsl-daggerheart": {
       "slug": "titterpig-dsl-daggerheart",
       "description": "Daggerheart - Titterpig DSL Implementation",
-      "pushedAt": "2026-11-23T09:00:30Z",
+      "pushedAt": "2026-12-25T23:10:03Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -1097,7 +1097,7 @@
       "declaredLicense": "Per-file",
       "topics": [],
       "hasIssues": true,
-      "freshness": "active",
+      "freshness": "fresh",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -1122,7 +1122,7 @@
     "titterpig-dsl-daggerheart-3rdparty": {
       "slug": "titterpig-dsl-daggerheart-3rdparty",
       "description": "Daggerheart 3rd Party",
-      "pushedAt": "2026-11-23T09:00:17Z",
+      "pushedAt": "2026-12-26T01:48:54Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -1131,7 +1131,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "active",
+      "freshness": "fresh",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -2824,7 +2824,7 @@
     "sortilege-vtt-daggerheart": {
       "slug": "sortilege-vtt-daggerheart",
       "description": "Daggerheart VTT",
-      "pushedAt": "2026-12-14T23:49:20Z",
+      "pushedAt": "2026-12-25T23:10:14Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2910,7 +2910,7 @@
     "sortilege-vtt-drawsteel": {
       "slug": "sortilege-vtt-drawsteel",
       "description": "Draw Steel VTT",
-      "pushedAt": "2026-12-24T18:25:06Z",
+      "pushedAt": "2026-12-25T21:34:05Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3082,7 +3082,7 @@
     "sortilege-vtt-invisiblesun": {
       "slug": "sortilege-vtt-invisiblesun",
       "description": "Invisible Sun VTT",
-      "pushedAt": "2026-12-14T23:49:44Z",
+      "pushedAt": "2026-12-25T20:14:19Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3727,7 +3727,7 @@
     "campaign-builder": {
       "slug": "campaign-builder",
       "description": null,
-      "pushedAt": "2026-12-13T21:12:54Z",
+      "pushedAt": "2026-12-25T20:00:42Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3770,7 +3770,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-12-24T14:37:28Z",
+      "pushedAt": "2026-12-25T14:30:02Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -3785,7 +3785,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-12-25T14:28:44Z",
+        "created_at": "2026-12-26T13:55:54Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -4051,7 +4051,7 @@
     "session-history": {
       "slug": "session-history",
       "description": "TTRPG Session History",
-      "pushedAt": "2026-12-25T01:38:55Z",
+      "pushedAt": "2026-12-25T21:06:40Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -4171,7 +4171,7 @@
     "dossiers": {
       "slug": "dossiers",
       "description": "Deep dives on constructed player characters",
-      "pushedAt": "2026-12-23T22:28:47Z",
+      "pushedAt": "2026-12-25T20:00:37Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6005,7 +6005,7 @@
     "caul": {
       "slug": "caul",
       "description": "Caul",
-      "pushedAt": "2026-12-14T23:53:27Z",
+      "pushedAt": "2026-12-25T23:10:37Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6322,7 +6322,7 @@
     "ptolus-velvet-glove-iron-fist": {
       "slug": "ptolus-velvet-glove-iron-fist",
       "description": null,
-      "pushedAt": "2026-12-15T03:25:00Z",
+      "pushedAt": "2026-12-25T22:54:18Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6451,7 +6451,7 @@
     "collateral": {
       "slug": "collateral",
       "description": "Collateral",
-      "pushedAt": "2026-12-24T18:26:25Z",
+      "pushedAt": "2026-12-25T21:35:20Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6537,35 +6537,26 @@
     "the-fallow-season-aegean": {
       "slug": "the-fallow-season-aegean",
       "description": "The Fallow Season (Aegean)",
-      "pushedAt": "2026-09-23T15:50:45Z",
+      "pushedAt": "2026-12-25T22:56:47Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
-      "language": null,
+      "language": "JavaScript",
       "license": null,
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "active",
+      "freshness": "fresh",
       "isDslCorpus": false,
       "openItems": 0,
       "lastRun": null,
       "standards": {
-        "readme": false,
+        "readme": true,
         "license": false,
         "ci": false
       },
       "hasBacklog": false,
       "tasks": [
-        {
-          "text": "Add a README",
-          "done": false,
-          "priority": 3,
-          "tags": [
-            "docs"
-          ],
-          "source": "standards"
-        },
         {
           "text": "Add a LICENSE",
           "done": false,
@@ -7318,9 +7309,90 @@
   },
   "untracked": [
     {
+      "slug": "ptolus-heirs-apparent",
+      "description": null,
+      "pushedAt": "2026-12-26T02:03:53Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "love-bites",
+      "description": null,
+      "pushedAt": "2026-12-26T01:19:54Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
       "slug": "descent-into-avernus",
       "description": null,
-      "pushedAt": "2026-12-25T03:36:35Z",
+      "pushedAt": "2026-12-25T23:10:37Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "preem-chooms",
+      "description": null,
+      "pushedAt": "2026-12-25T22:56:40Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "solvings-mystery",
+      "description": null,
+      "pushedAt": "2026-12-25T22:55:33Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "zenith",
+      "description": "Zenith, a Draw Steel campaign",
+      "pushedAt": "2026-12-25T21:34:07Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "nashoba",
+      "description": null,
+      "pushedAt": "2026-12-25T21:06:29Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "this-city-is-a-knife",
+      "description": "Campaign site: This City is a Knife (Daggerheart in Night City)",
+      "pushedAt": "2026-12-25T20:48:40Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "seven-ate-nine",
+      "description": null,
+      "pushedAt": "2026-12-25T20:17:59Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "messy",
+      "description": "Messy, a Good Society campaign (2025-2026)",
+      "pushedAt": "2026-12-25T17:24:38Z",
       "archived": false,
       "visibility": "private",
       "freshness": "fresh",
@@ -7329,16 +7401,16 @@
     {
       "slug": "titterpig-dsl-goodsociety",
       "description": null,
-      "pushedAt": "2026-12-25T03:34:14Z",
+      "pushedAt": "2026-12-25T16:39:26Z",
       "archived": false,
       "visibility": "private",
       "freshness": "fresh",
       "isDslCorpus": true
     },
     {
-      "slug": "love-bites",
-      "description": null,
-      "pushedAt": "2026-12-23T14:03:10Z",
+      "slug": "sortilege-vtt-goodsociety",
+      "description": "Sortilege VTT for Good Society, generated from titterpig-dsl-goodsociety",
+      "pushedAt": "2026-12-25T14:35:59Z",
       "archived": false,
       "visibility": "private",
       "freshness": "fresh",
