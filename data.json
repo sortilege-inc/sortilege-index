@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T14:10:05.418Z",
+  "generatedAt": "2026-12-28T17:27:28.542Z",
   "owner": "sortilege-inc",
   "counts": {
     "tracked": 176,
-    "org": 199,
-    "untracked": 23,
+    "org": 202,
+    "untracked": 26,
     "accessLimited": 0,
     "openTasks": 327,
     "backlogRepos": 2,
@@ -186,7 +186,7 @@
     "titterpig-mastra": {
       "slug": "titterpig-mastra",
       "description": null,
-      "pushedAt": "2026-12-25T16:39:39Z",
+      "pushedAt": "2026-12-28T17:05:34Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -224,7 +224,7 @@
     "titterpig-synthesist": {
       "slug": "titterpig-synthesist",
       "description": "Titterpig Synthesist",
-      "pushedAt": "2026-12-26T00:04:36Z",
+      "pushedAt": "2026-12-28T17:05:29Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -446,7 +446,7 @@
     "titterpig-index": {
       "slug": "titterpig-index",
       "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
-      "pushedAt": "2026-12-27T08:33:13Z",
+      "pushedAt": "2026-12-28T08:41:11Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3770,7 +3770,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-12-26T13:57:45Z",
+      "pushedAt": "2026-12-27T14:11:50Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -3785,7 +3785,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-12-27T14:09:53Z",
+        "created_at": "2026-12-28T17:27:19Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -4171,7 +4171,7 @@
     "dossiers": {
       "slug": "dossiers",
       "description": "Deep dives on constructed player characters",
-      "pushedAt": "2026-12-27T06:44:21Z",
+      "pushedAt": "2026-12-28T17:06:15Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -4368,7 +4368,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": false,
       "openItems": 0,
       "pagesUrl": "https://landing.sortilege.online/",
@@ -5971,7 +5971,7 @@
     "sjorseidr": {
       "slug": "sjorseidr",
       "description": "Sjórseiðr Campaign",
-      "pushedAt": "2026-12-12T19:53:14Z",
+      "pushedAt": "2026-12-27T21:13:57Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -7308,6 +7308,33 @@
     }
   },
   "untracked": [
+    {
+      "slug": "titterpig-dsl-yellowking",
+      "description": "The Yellow King RPG in the Titterpig DSL (spec 0.6)",
+      "pushedAt": "2026-12-28T17:04:36Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
+    },
+    {
+      "slug": "sortilege-vtt-legendsofthewulin",
+      "description": "Legends of the Wulin virtual tabletop",
+      "pushedAt": "2026-12-28T16:13:46Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "titterpig-dsl-legendsofthewulin",
+      "description": "Legends of the Wulin in the Titterpig DSL (spec 0.6)",
+      "pushedAt": "2026-12-27T20:41:39Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
+    },
     {
       "slug": "ptolus-heirs-apparent",
       "description": null,
