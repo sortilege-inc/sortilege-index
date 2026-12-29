@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T17:27:28.542Z",
+  "generatedAt": "2026-12-29T15:34:42.247Z",
   "owner": "sortilege-inc",
   "counts": {
     "tracked": 176,
-    "org": 202,
-    "untracked": 26,
+    "org": 205,
+    "untracked": 29,
     "accessLimited": 0,
-    "openTasks": 327,
+    "openTasks": 326,
     "backlogRepos": 2,
     "errors": 0
   },
@@ -186,7 +186,7 @@
     "titterpig-mastra": {
       "slug": "titterpig-mastra",
       "description": null,
-      "pushedAt": "2026-12-28T17:05:34Z",
+      "pushedAt": "2026-12-29T14:24:51Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -224,7 +224,7 @@
     "titterpig-synthesist": {
       "slug": "titterpig-synthesist",
       "description": "Titterpig Synthesist",
-      "pushedAt": "2026-12-28T17:05:29Z",
+      "pushedAt": "2026-12-29T14:24:47Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -369,7 +369,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": false,
       "openItems": 0,
       "lastRun": null,
@@ -446,7 +446,7 @@
     "titterpig-index": {
       "slug": "titterpig-index",
       "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
-      "pushedAt": "2026-12-28T08:41:11Z",
+      "pushedAt": "2026-12-29T08:34:34Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -1045,7 +1045,7 @@
     "titterpig-dsl-dnd5e-3rdparty": {
       "slug": "titterpig-dsl-dnd5e-3rdparty",
       "description": "Titterpig D&D 5e Third Party",
-      "pushedAt": "2026-12-25T22:39:31Z",
+      "pushedAt": "2026-12-29T14:23:54Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -1921,7 +1921,7 @@
     "titterpig-dsl-expanse": {
       "slug": "titterpig-dsl-expanse",
       "description": "Titterpig The Expanse",
-      "pushedAt": "2026-11-30T12:47:35Z",
+      "pushedAt": "2026-12-28T21:06:01Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -1935,21 +1935,12 @@
       "openItems": 0,
       "lastRun": null,
       "standards": {
-        "readme": false,
+        "readme": true,
         "license": true,
         "ci": false
       },
       "hasBacklog": false,
       "tasks": [
-        {
-          "text": "Add a README",
-          "done": false,
-          "priority": 3,
-          "tags": [
-            "docs"
-          ],
-          "source": "standards"
-        },
         {
           "text": "Add a CI workflow",
           "done": false,
@@ -2188,7 +2179,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -2514,7 +2505,7 @@
     "sortilege-vtt-aegean": {
       "slug": "sortilege-vtt-aegean",
       "description": "Aegean VTT",
-      "pushedAt": "2026-12-14T23:48:55Z",
+      "pushedAt": "2026-12-29T00:42:49Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2557,7 +2548,7 @@
     "sortilege-vtt-arkhamhorror": {
       "slug": "sortilege-vtt-arkhamhorror",
       "description": "Sortilege VTT for Arkham Horror RPG, generated from titterpig-dsl-arkhamhorror",
-      "pushedAt": "2026-12-16T16:33:45Z",
+      "pushedAt": "2026-12-29T04:28:24Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2652,7 +2643,7 @@
     "sortilege-vtt-beechersbibles": {
       "slug": "sortilege-vtt-beechersbibles",
       "description": "Sortilege VTT for Beecher's Bibles, generated from titterpig-dsl-beechersbibles",
-      "pushedAt": "2026-12-14T23:49:03Z",
+      "pushedAt": "2026-12-29T04:28:21Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2695,7 +2686,7 @@
     "sortilege-vtt-cityofwinter": {
       "slug": "sortilege-vtt-cityofwinter",
       "description": "City of Winter — the family's table, the atlas and the traditions, played by everyone (Sortilege VTT family)",
-      "pushedAt": "2026-12-14T23:49:07Z",
+      "pushedAt": "2026-12-29T00:42:50Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2738,7 +2729,7 @@
     "sortilege-vtt-coyotecrow": {
       "slug": "sortilege-vtt-coyotecrow",
       "description": "Coyote & Crow VTT",
-      "pushedAt": "2026-12-14T23:49:12Z",
+      "pushedAt": "2026-12-29T00:42:49Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2781,7 +2772,7 @@
     "sortilege-vtt-cyborg": {
       "slug": "sortilege-vtt-cyborg",
       "description": "CY_BORG virtual tabletop (Speed Run)",
-      "pushedAt": "2026-12-14T23:49:15Z",
+      "pushedAt": "2026-12-29T00:42:49Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2824,7 +2815,7 @@
     "sortilege-vtt-daggerheart": {
       "slug": "sortilege-vtt-daggerheart",
       "description": "Daggerheart VTT",
-      "pushedAt": "2026-12-25T23:10:14Z",
+      "pushedAt": "2026-12-29T00:42:52Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2867,7 +2858,7 @@
     "sortilege-vtt-dnd5e": {
       "slug": "sortilege-vtt-dnd5e",
       "description": "D&D 5e VTT",
-      "pushedAt": "2026-12-14T23:49:24Z",
+      "pushedAt": "2026-12-29T00:42:52Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2910,7 +2901,7 @@
     "sortilege-vtt-drawsteel": {
       "slug": "sortilege-vtt-drawsteel",
       "description": "Draw Steel VTT",
-      "pushedAt": "2026-12-25T21:34:05Z",
+      "pushedAt": "2026-12-29T00:42:52Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2953,7 +2944,7 @@
     "sortilege-vtt-eclipsephase1e": {
       "slug": "sortilege-vtt-eclipsephase1e",
       "description": "Eclipse Phase 1e VTT",
-      "pushedAt": "2026-12-14T23:49:32Z",
+      "pushedAt": "2026-12-29T02:27:47Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2996,7 +2987,7 @@
     "sortilege-vtt-eclipsephase2e": {
       "slug": "sortilege-vtt-eclipsephase2e",
       "description": "Eclipse Phase Second Edition VTT (Sortilege)",
-      "pushedAt": "2026-12-14T23:49:36Z",
+      "pushedAt": "2026-12-29T00:42:52Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3039,7 +3030,7 @@
     "sortilege-vtt-followmedown": {
       "slug": "sortilege-vtt-followmedown",
       "description": "Sortilege VTT for Follow Me Down, generated from titterpig-dsl-followmedown",
-      "pushedAt": "2026-12-14T23:49:40Z",
+      "pushedAt": "2026-12-29T04:28:23Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3082,7 +3073,7 @@
     "sortilege-vtt-invisiblesun": {
       "slug": "sortilege-vtt-invisiblesun",
       "description": "Invisible Sun VTT",
-      "pushedAt": "2026-12-25T20:14:19Z",
+      "pushedAt": "2026-12-29T00:42:54Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3125,7 +3116,7 @@
     "sortilege-vtt-l5r5e": {
       "slug": "sortilege-vtt-l5r5e",
       "description": "Legend of the Five Rings 5e VTT",
-      "pushedAt": "2026-12-15T15:35:07Z",
+      "pushedAt": "2026-12-29T00:42:54Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3168,7 +3159,7 @@
     "sortilege-vtt-lovecraftesque": {
       "slug": "sortilege-vtt-lovecraftesque",
       "description": "Sortilege VTT for Lovecraftesque, generated from titterpig-dsl-lovecraftesque",
-      "pushedAt": "2026-12-14T23:49:54Z",
+      "pushedAt": "2026-12-29T04:28:22Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3211,7 +3202,7 @@
     "sortilege-vtt-marvelmultiverse": {
       "slug": "sortilege-vtt-marvelmultiverse",
       "description": "Marvel Multiverse RPG VTT",
-      "pushedAt": "2026-12-14T23:49:58Z",
+      "pushedAt": "2026-12-29T00:42:54Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3254,7 +3245,7 @@
     "sortilege-vtt-pendragon5e": {
       "slug": "sortilege-vtt-pendragon5e",
       "description": "Sortilege VTT for Pendragon 5th edition, generated from titterpig-dsl-pendragon5e",
-      "pushedAt": "2026-12-14T23:50:02Z",
+      "pushedAt": "2026-12-29T00:42:54Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3297,7 +3288,7 @@
     "sortilege-vtt-pendragon6e": {
       "slug": "sortilege-vtt-pendragon6e",
       "description": "Pendragon 6e VTT",
-      "pushedAt": "2026-12-14T23:50:06Z",
+      "pushedAt": "2026-12-29T00:42:54Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3340,7 +3331,7 @@
     "sortilege-vtt-root": {
       "slug": "sortilege-vtt-root",
       "description": "Sortilege VTT for Root: The Roleplaying Game, generated from titterpig-dsl-root",
-      "pushedAt": "2026-12-14T23:50:10Z",
+      "pushedAt": "2026-12-29T04:28:21Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3383,7 +3374,7 @@
     "sortilege-vtt-stonetop": {
       "slug": "sortilege-vtt-stonetop",
       "description": "Stonetop VTT on the Titterpig DSL corpus",
-      "pushedAt": "2026-12-14T23:50:14Z",
+      "pushedAt": "2026-12-29T00:42:57Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3426,7 +3417,7 @@
     "sortilege-vtt-teeth": {
       "slug": "sortilege-vtt-teeth",
       "description": "TEETH",
-      "pushedAt": "2026-12-14T23:50:18Z",
+      "pushedAt": "2026-12-29T00:42:57Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3469,7 +3460,7 @@
     "sortilege-vtt-tor2e": {
       "slug": "sortilege-vtt-tor2e",
       "description": "The One Ring 2e",
-      "pushedAt": "2026-12-23T22:29:34Z",
+      "pushedAt": "2026-12-29T00:42:57Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3512,7 +3503,7 @@
     "sortilege-vtt-thingswebecome": {
       "slug": "sortilege-vtt-thingswebecome",
       "description": null,
-      "pushedAt": "2026-12-14T23:50:22Z",
+      "pushedAt": "2026-12-29T00:42:57Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3555,7 +3546,7 @@
     "sortilege-vtt-thousandyearvampire": {
       "slug": "sortilege-vtt-thousandyearvampire",
       "description": "Thousand Year Old Vampire: a solo play surface over the Titterpig DSL corpus",
-      "pushedAt": "2026-12-14T23:50:26Z",
+      "pushedAt": "2026-12-29T00:42:57Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3598,7 +3589,7 @@
     "sortilege-vtt-troika": {
       "slug": "sortilege-vtt-troika",
       "description": "Troika VTT",
-      "pushedAt": "2026-12-14T23:50:35Z",
+      "pushedAt": "2026-12-29T00:42:59Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3641,7 +3632,7 @@
     "sortilege-vtt-vtm5e": {
       "slug": "sortilege-vtt-vtm5e",
       "description": "Vampire: the Masquerade 5e VTT",
-      "pushedAt": "2026-12-18T00:55:23Z",
+      "pushedAt": "2026-12-29T00:42:59Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3684,7 +3675,7 @@
     "sortilege-vtt-wield": {
       "slug": "sortilege-vtt-wield",
       "description": "Sortilege VTT for Wield, generated from titterpig-dsl-wield",
-      "pushedAt": "2026-12-18T19:19:17Z",
+      "pushedAt": "2026-12-29T04:28:24Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3727,7 +3718,7 @@
     "campaign-builder": {
       "slug": "campaign-builder",
       "description": null,
-      "pushedAt": "2026-12-25T20:00:42Z",
+      "pushedAt": "2026-12-28T21:06:06Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3770,7 +3761,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-12-27T14:11:50Z",
+      "pushedAt": "2026-12-28T17:28:46Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -3785,7 +3776,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-12-28T17:27:19Z",
+        "created_at": "2026-12-29T15:34:30Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -4171,7 +4162,7 @@
     "dossiers": {
       "slug": "dossiers",
       "description": "Deep dives on constructed player characters",
-      "pushedAt": "2026-12-28T17:06:15Z",
+      "pushedAt": "2026-12-29T14:28:28Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -5484,7 +5475,7 @@
     "wyldwolf-axis": {
       "slug": "wyldwolf-axis",
       "description": "Wyldwolf Axis",
-      "pushedAt": "2026-12-14T23:54:09Z",
+      "pushedAt": "2026-12-29T01:14:10Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -5613,7 +5604,7 @@
     "tccon26": {
       "slug": "tccon26",
       "description": "Twin Cities Con 2026",
-      "pushedAt": "2026-12-10T03:28:14Z",
+      "pushedAt": "2026-12-29T02:28:01Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6005,7 +5996,7 @@
     "caul": {
       "slug": "caul",
       "description": "Caul",
-      "pushedAt": "2026-12-25T23:10:37Z",
+      "pushedAt": "2026-12-29T00:43:28Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6073,7 +6064,7 @@
     "portents-and-fortunes": {
       "slug": "portents-and-fortunes",
       "description": "Portents & Fortunes",
-      "pushedAt": "2026-12-15T15:39:00Z",
+      "pushedAt": "2026-12-29T01:14:10Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6159,7 +6150,7 @@
     "the-bushi-oni": {
       "slug": "the-bushi-oni",
       "description": "The Bushi Oni",
-      "pushedAt": "2026-12-15T15:38:55Z",
+      "pushedAt": "2026-12-29T01:14:10Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6236,7 +6227,7 @@
     "fall-of-london-2023": {
       "slug": "fall-of-london-2023",
       "description": "Fall of London",
-      "pushedAt": "2026-12-18T01:00:19Z",
+      "pushedAt": "2026-12-29T00:43:28Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6279,7 +6270,7 @@
     "banes-of-beleriand": {
       "slug": "banes-of-beleriand",
       "description": "Banes of Beleriand",
-      "pushedAt": "2026-12-23T23:21:03Z",
+      "pushedAt": "2026-12-29T00:43:32Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6322,7 +6313,7 @@
     "ptolus-velvet-glove-iron-fist": {
       "slug": "ptolus-velvet-glove-iron-fist",
       "description": null,
-      "pushedAt": "2026-12-25T22:54:18Z",
+      "pushedAt": "2026-12-29T00:43:36Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6365,7 +6356,7 @@
     "the-fallow-season": {
       "slug": "the-fallow-season",
       "description": "The Fallow Season (Theros, D&D 5e) — an instance of sortilege-vtt-dnd5e",
-      "pushedAt": "2026-12-14T23:53:35Z",
+      "pushedAt": "2026-12-29T01:39:33Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6451,7 +6442,7 @@
     "collateral": {
       "slug": "collateral",
       "description": "Collateral",
-      "pushedAt": "2026-12-25T21:35:20Z",
+      "pushedAt": "2026-12-29T01:14:10Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6537,7 +6528,7 @@
     "the-fallow-season-aegean": {
       "slug": "the-fallow-season-aegean",
       "description": "The Fallow Season (Aegean)",
-      "pushedAt": "2026-12-25T22:56:47Z",
+      "pushedAt": "2026-12-29T00:43:40Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6580,7 +6571,7 @@
     "blood-cotillion": {
       "slug": "blood-cotillion",
       "description": "Blood Cotillion under the 2024 rules — an instance of sortilege-vtt-dnd5e",
-      "pushedAt": "2026-12-14T23:53:49Z",
+      "pushedAt": "2026-12-29T00:43:44Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6623,7 +6614,7 @@
     "perihelion": {
       "slug": "perihelion",
       "description": "Perihelion — an Eclipse Phase 2e campaign (Sortilege)",
-      "pushedAt": "2026-12-14T23:53:53Z",
+      "pushedAt": "2026-12-29T00:43:40Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6666,7 +6657,7 @@
     "at-the-wolds-end": {
       "slug": "at-the-wolds-end",
       "description": "At the Wold's End: a Stonetop campaign, an instance of sortilege-vtt-stonetop",
-      "pushedAt": "2026-12-14T23:53:39Z",
+      "pushedAt": "2026-12-29T00:43:36Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6718,7 +6709,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": false,
       "openItems": 0,
       "lastRun": null,
@@ -6752,7 +6743,7 @@
     "war-of-princes": {
       "slug": "war-of-princes",
       "description": "Vampire: the Dark Ages - War of Princes",
-      "pushedAt": "2026-12-20T17:57:21Z",
+      "pushedAt": "2026-12-29T01:14:10Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6829,7 +6820,7 @@
     "fragilepeace": {
       "slug": "fragilepeace",
       "description": "The Fragile Peace",
-      "pushedAt": "2026-12-15T15:38:51Z",
+      "pushedAt": "2026-12-29T03:19:19Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6940,7 +6931,7 @@
     "war-of-the-dragon-banners": {
       "slug": "war-of-the-dragon-banners",
       "description": "War of the Dragon Banners",
-      "pushedAt": "2026-12-14T23:53:10Z",
+      "pushedAt": "2026-12-29T00:43:32Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6983,7 +6974,7 @@
     "blood-and-other-drugs": {
       "slug": "blood-and-other-drugs",
       "description": "Blood & Other Drugs",
-      "pushedAt": "2026-12-18T01:00:16Z",
+      "pushedAt": "2026-12-29T14:24:17Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -7026,7 +7017,7 @@
     "physician-heal-thyself": {
       "slug": "physician-heal-thyself",
       "description": "Physician Heal Thyself",
-      "pushedAt": "2026-12-18T01:00:12Z",
+      "pushedAt": "2026-12-29T00:43:28Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -7069,7 +7060,7 @@
     "naadag-hasaka": {
       "slug": "naadag-hasaka",
       "description": "Naadag Hasaka",
-      "pushedAt": "2026-12-14T23:53:57Z",
+      "pushedAt": "2026-12-29T00:43:28Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -7112,7 +7103,7 @@
     "x-front": {
       "slug": "x-front",
       "description": "X-FRONT",
-      "pushedAt": "2026-12-14T23:53:03Z",
+      "pushedAt": "2026-12-29T00:43:32Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -7223,7 +7214,7 @@
     "yongardy": {
       "slug": "yongardy",
       "description": "Down In Yongardy — a solo run on the Troika! VTT (an instance of sortilege-vtt-troika)",
-      "pushedAt": "2026-12-14T23:52:55Z",
+      "pushedAt": "2026-12-29T00:43:32Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -7266,7 +7257,7 @@
     "thousand-year-vampire": {
       "slug": "thousand-year-vampire",
       "description": "Ruslana: a game of Thousand Year Old Vampire (instance of sortilege-vtt-thousandyearvampire)",
-      "pushedAt": "2026-12-14T23:53:44Z",
+      "pushedAt": "2026-12-29T00:43:40Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -7309,6 +7300,141 @@
   },
   "untracked": [
     {
+      "slug": "nashoba",
+      "description": null,
+      "pushedAt": "2026-12-29T14:28:15Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "wield-control",
+      "description": null,
+      "pushedAt": "2026-12-29T14:26:35Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "messy",
+      "description": "Messy, a Good Society campaign (2025-2026)",
+      "pushedAt": "2026-12-29T14:26:35Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "twice-is-always",
+      "description": "Twice is Always, an Expanse campaign archive",
+      "pushedAt": "2026-12-29T14:26:34Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "sortilege-vtt-weirdofhali",
+      "description": null,
+      "pushedAt": "2026-12-29T04:28:25Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "sortilege-vtt-goodsociety",
+      "description": "Sortilege VTT for Good Society, generated from titterpig-dsl-goodsociety",
+      "pushedAt": "2026-12-29T04:28:25Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "sortilege-vtt-solarisarcanum",
+      "description": null,
+      "pushedAt": "2026-12-29T04:28:24Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "sortilege-vtt-legendsofthewulin",
+      "description": "Legends of the Wulin virtual tabletop",
+      "pushedAt": "2026-12-29T04:28:23Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "sortilege-vtt-expanse",
+      "description": "The Expanse VTT",
+      "pushedAt": "2026-12-29T04:28:23Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "zenith",
+      "description": "Zenith, a Draw Steel campaign",
+      "pushedAt": "2026-12-29T00:43:44Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "love-bites",
+      "description": null,
+      "pushedAt": "2026-12-29T00:43:40Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "seven-ate-nine",
+      "description": null,
+      "pushedAt": "2026-12-29T00:43:40Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "ptolus-heirs-apparent",
+      "description": null,
+      "pushedAt": "2026-12-29T00:43:36Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "descent-into-avernus",
+      "description": null,
+      "pushedAt": "2026-12-29T00:43:28Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "titterpig-dsl-tidalblades",
+      "description": null,
+      "pushedAt": "2026-12-28T17:30:02Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
+    },
+    {
       "slug": "titterpig-dsl-yellowking",
       "description": "The Yellow King RPG in the Titterpig DSL (spec 0.6)",
       "pushedAt": "2026-12-28T17:04:36Z",
@@ -7318,15 +7444,6 @@
       "isDslCorpus": true
     },
     {
-      "slug": "sortilege-vtt-legendsofthewulin",
-      "description": "Legends of the Wulin virtual tabletop",
-      "pushedAt": "2026-12-28T16:13:46Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
       "slug": "titterpig-dsl-legendsofthewulin",
       "description": "Legends of the Wulin in the Titterpig DSL (spec 0.6)",
       "pushedAt": "2026-12-27T20:41:39Z",
@@ -7334,33 +7451,6 @@
       "visibility": "private",
       "freshness": "fresh",
       "isDslCorpus": true
-    },
-    {
-      "slug": "ptolus-heirs-apparent",
-      "description": null,
-      "pushedAt": "2026-12-26T16:07:55Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "love-bites",
-      "description": null,
-      "pushedAt": "2026-12-26T01:19:54Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "descent-into-avernus",
-      "description": null,
-      "pushedAt": "2026-12-25T23:10:37Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
     },
     {
       "slug": "preem-chooms",
@@ -7381,45 +7471,9 @@
       "isDslCorpus": false
     },
     {
-      "slug": "zenith",
-      "description": "Zenith, a Draw Steel campaign",
-      "pushedAt": "2026-12-25T21:34:07Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "nashoba",
-      "description": null,
-      "pushedAt": "2026-12-25T21:06:29Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
       "slug": "this-city-is-a-knife",
       "description": "Campaign site: This City is a Knife (Daggerheart in Night City)",
       "pushedAt": "2026-12-25T20:48:40Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "seven-ate-nine",
-      "description": null,
-      "pushedAt": "2026-12-25T20:17:59Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "messy",
-      "description": "Messy, a Good Society campaign (2025-2026)",
-      "pushedAt": "2026-12-25T17:24:38Z",
       "archived": false,
       "visibility": "private",
       "freshness": "fresh",
@@ -7433,33 +7487,6 @@
       "visibility": "private",
       "freshness": "fresh",
       "isDslCorpus": true
-    },
-    {
-      "slug": "sortilege-vtt-goodsociety",
-      "description": "Sortilege VTT for Good Society, generated from titterpig-dsl-goodsociety",
-      "pushedAt": "2026-12-25T14:35:59Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-solarisarcanum",
-      "description": null,
-      "pushedAt": "2026-12-23T00:02:48Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-weirdofhali",
-      "description": null,
-      "pushedAt": "2026-12-23T00:02:43Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
     },
     {
       "slug": "titterpig-dsl-solarisarcanum",
@@ -7505,15 +7532,6 @@
       "visibility": "private",
       "freshness": "fresh",
       "isDslCorpus": true
-    },
-    {
-      "slug": "wield-control",
-      "description": null,
-      "pushedAt": "2026-12-18T19:19:20Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
     },
     {
       "slug": "titterpig-dsl-wta5e",
