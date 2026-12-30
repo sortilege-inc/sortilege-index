@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T15:34:42.247Z",
+  "generatedAt": "2026-12-30T14:51:05.907Z",
   "owner": "sortilege-inc",
   "counts": {
     "tracked": 176,
-    "org": 205,
-    "untracked": 29,
+    "org": 206,
+    "untracked": 30,
     "accessLimited": 0,
     "openTasks": 326,
     "backlogRepos": 2,
@@ -186,7 +186,7 @@
     "titterpig-mastra": {
       "slug": "titterpig-mastra",
       "description": null,
-      "pushedAt": "2026-12-29T14:24:51Z",
+      "pushedAt": "2026-12-29T21:02:57Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -224,7 +224,7 @@
     "titterpig-synthesist": {
       "slug": "titterpig-synthesist",
       "description": "Titterpig Synthesist",
-      "pushedAt": "2026-12-29T14:24:47Z",
+      "pushedAt": "2026-12-29T21:02:53Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -446,7 +446,7 @@
     "titterpig-index": {
       "slug": "titterpig-index",
       "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
-      "pushedAt": "2026-12-29T08:34:34Z",
+      "pushedAt": "2026-12-30T08:38:53Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -771,7 +771,7 @@
       "declaredLicense": "Per-file",
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -1045,7 +1045,7 @@
     "titterpig-dsl-dnd5e-3rdparty": {
       "slug": "titterpig-dsl-dnd5e-3rdparty",
       "description": "Titterpig D&D 5e Third Party",
-      "pushedAt": "2026-12-29T14:23:54Z",
+      "pushedAt": "2026-12-29T21:02:22Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -1457,7 +1457,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -3159,7 +3159,7 @@
     "sortilege-vtt-lovecraftesque": {
       "slug": "sortilege-vtt-lovecraftesque",
       "description": "Sortilege VTT for Lovecraftesque, generated from titterpig-dsl-lovecraftesque",
-      "pushedAt": "2026-12-29T04:28:22Z",
+      "pushedAt": "2026-12-29T15:41:41Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3761,7 +3761,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-12-28T17:28:46Z",
+      "pushedAt": "2026-12-29T15:35:54Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -3776,7 +3776,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-12-29T15:34:30Z",
+        "created_at": "2026-12-30T14:50:55Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -4162,7 +4162,7 @@
     "dossiers": {
       "slug": "dossiers",
       "description": "Deep dives on constructed player characters",
-      "pushedAt": "2026-12-29T14:28:28Z",
+      "pushedAt": "2026-12-29T20:08:53Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -4409,7 +4409,7 @@
     "registration": {
       "slug": "registration",
       "description": "Event Registration for sortilege.online",
-      "pushedAt": "2026-12-24T17:51:05Z",
+      "pushedAt": "2026-12-29T16:49:08Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -4424,7 +4424,7 @@
       "pagesUrl": "https://rsvp.sortilege.online/",
       "lastRun": {
         "conclusion": "success",
-        "created_at": "2026-12-24T17:51:06Z",
+        "created_at": "2026-12-29T16:49:09Z",
         "head_branch": "main",
         "name": "pages build and deployment",
         "status": "completed"
@@ -5996,7 +5996,7 @@
     "caul": {
       "slug": "caul",
       "description": "Caul",
-      "pushedAt": "2026-12-29T00:43:28Z",
+      "pushedAt": "2026-12-29T17:45:27Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -6150,7 +6150,7 @@
     "the-bushi-oni": {
       "slug": "the-bushi-oni",
       "description": "The Bushi Oni",
-      "pushedAt": "2026-12-29T01:14:10Z",
+      "pushedAt": "2026-12-29T16:49:35Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -7300,6 +7300,33 @@
   },
   "untracked": [
     {
+      "slug": "titterpig-dsl-break",
+      "description": "BREAK!! RPG Core Rules in the Titterpig DSL (spec 0.6)",
+      "pushedAt": "2026-12-29T18:40:53Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": true
+    },
+    {
+      "slug": "sortilege-vtt-goodsociety",
+      "description": "Sortilege VTT for Good Society, generated from titterpig-dsl-goodsociety",
+      "pushedAt": "2026-12-29T17:45:18Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
+      "slug": "messy",
+      "description": "Messy, a Good Society campaign (2025-2026)",
+      "pushedAt": "2026-12-29T16:58:16Z",
+      "archived": false,
+      "visibility": "private",
+      "freshness": "fresh",
+      "isDslCorpus": false
+    },
+    {
       "slug": "nashoba",
       "description": null,
       "pushedAt": "2026-12-29T14:28:15Z",
@@ -7318,15 +7345,6 @@
       "isDslCorpus": false
     },
     {
-      "slug": "messy",
-      "description": "Messy, a Good Society campaign (2025-2026)",
-      "pushedAt": "2026-12-29T14:26:35Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
       "slug": "twice-is-always",
       "description": "Twice is Always, an Expanse campaign archive",
       "pushedAt": "2026-12-29T14:26:34Z",
@@ -7338,15 +7356,6 @@
     {
       "slug": "sortilege-vtt-weirdofhali",
       "description": null,
-      "pushedAt": "2026-12-29T04:28:25Z",
-      "archived": false,
-      "visibility": "private",
-      "freshness": "fresh",
-      "isDslCorpus": false
-    },
-    {
-      "slug": "sortilege-vtt-goodsociety",
-      "description": "Sortilege VTT for Good Society, generated from titterpig-dsl-goodsociety",
       "pushedAt": "2026-12-29T04:28:25Z",
       "archived": false,
       "visibility": "private",
