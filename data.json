@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:01:03.045Z",
+  "generatedAt": "2027-01-01T15:31:39.330Z",
   "owner": "sortilege-inc",
   "counts": {
     "tracked": 176,
@@ -224,7 +224,7 @@
     "titterpig-synthesist": {
       "slug": "titterpig-synthesist",
       "description": "Titterpig Synthesist",
-      "pushedAt": "2026-12-30T22:43:03Z",
+      "pushedAt": "2026-12-31T18:00:54Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -446,7 +446,7 @@
     "titterpig-index": {
       "slug": "titterpig-index",
       "description": "Generated index of Titterpig corpora, VTTs, instances and utilities, with DSL versions",
-      "pushedAt": "2026-12-31T08:37:43Z",
+      "pushedAt": "2027-01-01T08:40:18Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -891,7 +891,7 @@
       "declaredLicense": null,
       "topics": [],
       "hasIssues": true,
-      "freshness": "fresh",
+      "freshness": "active",
       "isDslCorpus": true,
       "openItems": 0,
       "lastRun": null,
@@ -1174,7 +1174,7 @@
     "titterpig-dsl-draw-steel": {
       "slug": "titterpig-dsl-draw-steel",
       "description": "Draw Steel Titterpig DSL Implementation",
-      "pushedAt": "2026-12-30T22:42:12Z",
+      "pushedAt": "2026-12-31T18:00:37Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -2901,7 +2901,7 @@
     "sortilege-vtt-drawsteel": {
       "slug": "sortilege-vtt-drawsteel",
       "description": "Draw Steel VTT",
-      "pushedAt": "2026-12-30T22:42:48Z",
+      "pushedAt": "2026-12-31T18:01:55Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
@@ -3761,7 +3761,7 @@
     "sortilege-index": {
       "slug": "sortilege-index",
       "description": "Sortilege Project Index",
-      "pushedAt": "2026-12-30T14:52:51Z",
+      "pushedAt": "2026-12-31T15:02:31Z",
       "archived": false,
       "visibility": "public",
       "defaultBranch": "main",
@@ -3776,7 +3776,7 @@
       "pagesUrl": "https://sortilege-inc.github.io/sortilege-index/",
       "lastRun": {
         "conclusion": null,
-        "created_at": "2026-12-31T15:00:57Z",
+        "created_at": "2027-01-01T15:31:32Z",
         "head_branch": "main",
         "name": "Refresh live state",
         "status": "in_progress"
@@ -6442,7 +6442,7 @@
     "collateral": {
       "slug": "collateral",
       "description": "Collateral",
-      "pushedAt": "2026-12-30T22:42:59Z",
+      "pushedAt": "2026-12-31T18:02:27Z",
       "archived": false,
       "visibility": "private",
       "defaultBranch": "main",
